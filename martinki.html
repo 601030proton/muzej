@@ -18,7 +18,6 @@
   <link rel="stylesheet" href="article-headlines.css">
   <link rel="stylesheet" href="article-intro.css?v=20261113-deck-below-fold-2">
   <link rel="stylesheet" href="bylines.css?v=20261107">
-  <link rel="stylesheet" href="editorial-sources.css?v=20261124-editorial">
   <link rel="stylesheet" href="muzej-header.css?v=20261127-scroll-masthead">
   <link rel="stylesheet" href="muzej-footer-logo.css?v=20261124-editorial">
   <link rel="stylesheet" href="more-from-muzej.css?v=20261124-editorial">
@@ -32,12 +31,6 @@
     .journal-hero img { min-height: 0; object-position: left top; }
     .martinki-page .muzej-intro-deck { text-wrap: pretty; }
     .martinki-page .article-shell > .content-row { margin-bottom: 0; }
-    @media (min-width: 761px) {
-      .martinki-page .article-shell > .sources-section.muzej-sources-end {
-        width: calc((100% - var(--journal-gap)) / 2);
-        max-width: none;
-      }
-    }
     .martinki-verse { margin: 36px 0; padding-block: 22px; border-block: 1px solid #dedbd6; }
     .martinki-verse p { margin: 0; }
     .martinki-verse p + p { margin-top: .55em; }
@@ -47,6 +40,7 @@
     }
   </style>
 <link rel="stylesheet" href="./photo-rails.css?v=20261129-rails">
+<link rel="stylesheet" href="./editorial-sources.css?v=20261129-sources">
 </head>
 <body class="journal-layout martinki-page">
   <header class="site-header">
@@ -110,7 +104,7 @@
         </div>
       </div>
 
-      <section class="sources-section muzej-sources muzej-sources-end" aria-labelledby="martinki-sources">
+      <section class="sources-section muzej-sources" aria-labelledby="martinki-sources">
         <h2 class="section-heading" id="martinki-sources">Sources</h2>
         <p>Miladinov, Dimitar and Konstantin. <a href="https://mk.wikisource.org/wiki/Зборник_на_Миладиновци/_Обичаи">“Customs,” in the Miladinov Brothers’ Collection</a>. Zagreb, 1861. The Kukuš entry records the song fragment and mentions Struga. English translation by Muzej.</p>
         <p>Institute for Folklore “Marko Cepenkov” and the Cultural Heritage Protection Office. <a href="https://ich.unesco.org/doc/src/34881.pdf">“The Custom Martinki.”</a> Macedonian heritage inventory and protection decision.</p>
