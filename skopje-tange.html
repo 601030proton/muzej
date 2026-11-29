@@ -199,10 +199,6 @@ a { color: inherit; }
   background: rgba(23, 21, 19, 0.035);
 }
 
-main {
-  padding-top: clamp(24px, 3.2vw, 48px);
-}
-
 .feature {
   padding:
     clamp(0px, 0.6vw, 6px)
@@ -747,7 +743,12 @@ body.muzej-logo-hidden .site-header .brand-mark {
   .site-header .utility-panel .utility-menu-item { justify-content: center; min-height: 2.75rem; padding: 0.72rem 0; text-align: center; }
 }
 
-.tange-title-phrase { white-space: nowrap; }
+.tange-article main h1.muzej-article-title { text-wrap: wrap; }
+.tange-article .feature-copy .feature-kicker {
+  font: 400 11px/1.4 "Helvetica Neue", Helvetica, Arial, sans-serif;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
 .city-wall-reprint .article-body-copy { width: min(100%, 620px); }
 .city-wall-reprint .section-heading {
   max-width: 24ch;
@@ -851,10 +852,11 @@ body.muzej-logo-hidden .site-header .brand-mark {
 
 <main>
   <header class="feature muzej-sticky-opening"><div class="feature-inner"><div class="feature-copy">
+        <p class="feature-kicker">Architecture | Skopje</p>
         <p class="feature-byline muzej-byline">Words <strong>Vlatko P. Korobar and Jasmina Siljanoska</strong></p>
-        <h1 class="muzej-article-title feature-title">Tokyo <span class="tange-title-phrase">on the Vardar</span></h1>
+        <h1 class="muzej-article-title feature-title">Tokyo on the Vardar</h1>
       </div><div class="feature-scroll-column"><figure class="feature-media">
-        <img src="./Assets/Kenzo%20Article/Tange%20Pics/kenzohero.png" alt="Kenzo Tange portrait collage with Skopje brutalist architecture and red geometric forms">
+        <img src="./Assets/Kenzo%20Article/Tange%20Pics/kenzohero.png" alt="Kenzo Tange portrait collage with Skopje brutalist architecture and red geometric forms" width="4500" height="6000" fetchpriority="high">
       </figure><p class="feature-deck">How ideas from Tange’s Tokyo Bay plan became part of Skopje’s City Wall housing.</p></div></div></header>
 
   <article class="article-shell city-wall-reprint" aria-label="The Skopje City Wall Housing Complex">
