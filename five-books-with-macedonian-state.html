@@ -972,6 +972,11 @@ body.muzej-logo-hidden .site-header .brand-mark {
   margin-top: clamp(3rem, 6.2vw, 6.75rem);
   align-items: start;
 }
+@media (min-width: 981px) {
+  .article-books .book-entry {
+    grid-template-columns: minmax(0, var(--muzej-sticky-photo-width)) minmax(0, 1fr);
+  }
+}
 .article-books .book-intro + .book-entry {
   margin-top: clamp(2.6rem, 5vw, 4.8rem);
 }
