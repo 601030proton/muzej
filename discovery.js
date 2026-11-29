@@ -130,7 +130,6 @@
       "title": "Composition aux visages",
       "details": "Jean Lambert-Rucki · 1919 · Oil on canvas",
       "museum": "",
-      "source": "https://www.artlexicon.mk/foreign-painters-in-macedonia/lambert-jean-rucki/",
       "image": "./Assets/Discovery/composition-aux-visages.webp"
     },
     {
@@ -138,7 +137,6 @@
       "title": "Macedonian Women in Kruševo",
       "details": "Albert Gartmann · 1916",
       "museum": "",
-      "source": "https://www.artlexicon.mk/foreign-painters-in-macedonia/gartmann-albert/",
       "image": "./Assets/Discovery/women-in-krusevo-clean.webp"
     },
     {
@@ -146,15 +144,13 @@
       "title": "Rider near the Skopje Viaduct",
       "details": "Ernst Richard Dietze · 1917 · Oil on panel",
       "museum": "",
-      "source": "https://www.artlexicon.mk/foreign-painters-in-macedonia/dietze-richard-ernst/",
       "image": "./Assets/Discovery/skopje-viaduct-rider-clean.webp"
     },
     {
       "id": "stip-pottery-market",
       "title": "Pottery Market in Štip",
       "details": "Ludvík Kuba · 1925 · Oil on panel",
-      "museum": "Private collection (documented by Art Lexicon)",
-      "source": "https://www.artlexicon.mk/foreign-painters-in-macedonia/kuba-ludvik/",
+      "museum": "Private collection",
       "image": "./Assets/Discovery/stip-pottery-market-clean.webp"
     },
     {
@@ -170,15 +166,13 @@
       "title": "Kratovo",
       "details": "Ivan Ivanov (Ivanić) · 1915 · Oil on canvas",
       "museum": "",
-      "source": "https://www.artlexicon.mk/foreign-painters-in-macedonia/ivanov-ivan/",
       "image": "./Assets/Discovery/kratovo-1915.webp"
     },
     {
       "id": "nerezi-monastery",
       "title": "Nerezi Monastery near Skopje",
       "details": "František Malý · 1934 · Oil on canvas",
-      "museum": "Private collection (documented by Art Lexicon)",
-      "source": "https://www.artlexicon.mk/foreign-painters-in-macedonia/maly-frantisek/",
+      "museum": "Private collection",
       "image": "./Assets/Discovery/nerezi-monastery-clean.webp"
     },
     {
@@ -186,7 +180,6 @@
       "title": "Solun",
       "details": "Alexandre Noll · 1917 · Woodcut",
       "museum": "",
-      "source": "https://www.artlexicon.mk/foreign-painters-in-macedonia/noll-alexandre/",
       "image": "./Assets/Discovery/solun-noll-clean.webp"
     },
     {
@@ -194,7 +187,6 @@
       "title": "Bridge in Struga",
       "details": "Stanyo Stamatov · 1915 · Watercolor",
       "museum": "",
-      "source": "https://www.artlexicon.mk/foreign-painters-in-macedonia/stanyo-stamatov/",
       "image": "./Assets/Discovery/bridge-in-struga.webp"
     },
     {
@@ -218,7 +210,6 @@
       "title": "Landscape in Macedonia",
       "details": "Frédéric-Marius de Buzon · 1923",
       "museum": "",
-      "source": "https://www.artlexicon.mk/foreign-painters-in-macedonia/buzon-de-frederic-marius/",
       "image": "./Assets/Discovery/landscape-in-macedonia.webp"
     },
     {
@@ -226,7 +217,6 @@
       "title": "Macedonian Folk Dress",
       "details": "Olga Benson · 1930 · Watercolor",
       "museum": "",
-      "source": "https://www.artlexicon.mk/foreign-painters-in-macedonia/benson-olga/",
       "image": "./Assets/Discovery/macedonian-folk-dress-benson.webp"
     },
     {
@@ -234,7 +224,6 @@
       "title": "Skopje",
       "details": "Danyo Chokanov · 1942 · Oil on canvas",
       "museum": "",
-      "source": "https://www.artlexicon.mk/foreign-painters-in-macedonia/chokanov-denyo-denju-1901-1982/",
       "image": "./Assets/Discovery/skopje-chokanov.webp"
     },
     {
@@ -242,7 +231,6 @@
       "title": "Veiled Women, Solun",
       "details": "Pierre Combet-Descombes · 1916 · Oil on board",
       "museum": "",
-      "source": "https://www.artlexicon.mk/foreign-painters-in-macedonia/combet-descombes-pierre-1885-1966/",
       "image": "./Assets/Discovery/veiled-women-solun.webp"
     },
     {
