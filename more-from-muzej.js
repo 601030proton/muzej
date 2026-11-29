@@ -255,6 +255,33 @@
     }
   ];
 
+  var skopjeNightRelated = [
+    {
+      href: "experimental-music.html",
+      title: "Experimental Music in Macedonia",
+      kicker: "Music | Macedonia",
+      dek: "Independent radio, record labels, and ten recordings from the mid-2020s.",
+      image: "./Assets/Experimental%20Music/chlen-16.webp",
+      alt: "Chlen 16’s bassist performing in front of a crowd."
+    },
+    {
+      href: "galika.html",
+      title: "Galika",
+      kicker: "Music | Galičnik",
+      dek: "House music from dusk to dawn at a horse ranch in Galičnik.",
+      image: "./Assets/Galika/galika-dance-floor.webp",
+      alt: "A crowd dancing beside the DJ booth under red light."
+    },
+    {
+      href: "skopje-brutalism.html",
+      title: "Concrete Skopje",
+      kicker: "Architecture | Skopje",
+      dek: "Six modernist buildings in Skopje.",
+      image: "./Assets/Homepage/telecommunications-centre-and-central-post-office.webp",
+      alt: "The concrete forms of Skopje’s Central Post Office and telecommunications complex."
+    }
+  ];
+
   function currentSlug() {
     var file = window.location.pathname.split("/").pop() || "";
     return decodeURIComponent(file).replace(/\.html?$/i, "");
@@ -375,6 +402,7 @@
     }).map(function (item) {
       return candidates.find(function (article) { return article.slug === item; });
     }).filter(Boolean) : seededShuffle(candidates, "more-from-muzej:" + slug);
+    if (slug === "skopje-at-night") related = skopjeNightRelated;
     related = related.slice(0, 3);
 
     section.className = "more-from-muzej";
