@@ -1173,7 +1173,6 @@ dialog::backdrop{background:#fff}.viewer-bar{display:flex;justify-content:space-
   aspect-ratio: var(--image-ratio);
   position: relative;
 }
-.veles-feature .veles-plate-pair .image-open,
 .veles-feature .veles-portrait-art .image-open { width: 82%; }
 .veles-feature .veles-plate .image-open > img {
   position: absolute;
@@ -1200,7 +1199,6 @@ dialog::backdrop{background:#fff}.viewer-bar{display:flex;justify-content:space-
   font: 400 11px/1.5 Helvetica, Arial, sans-serif;
   color: #000;
 }
-.veles-feature .veles-plate-pair + figcaption,
 .veles-feature .veles-portrait-art figcaption { margin-inline: 9%; }
 
 .veles-feature .guide-image.veles-full-plate {
@@ -1219,30 +1217,18 @@ dialog::backdrop{background:#fff}.viewer-bar{display:flex;justify-content:space-
 .veles-feature .guide-prose { max-width: 36em; }
 @media (max-width: 640px) {
   .veles-feature .guide-image.veles-full-plate { max-width: 480px; }
-  .veles-feature .veles-plate-pair .image-open { width: 76%; }
-  .veles-feature .veles-plate-pair + figcaption { margin-inline: 12%; }
 }
 .veles-feature .veles-plate-pair img { filter: none; }
-.veles-feature .veles-plate-pair .image-open { width: 100%; }
-.veles-feature .veles-plate-pair + figcaption { margin-inline: 0; }
-.veles-feature .guide-image:has(.veles-plate-pair) { justify-content: flex-start; }
-/* Keep the drawings rail bounded by the drawings and their captions. */
-.veles-feature #drawings .guide-image { aspect-ratio: auto; }
-@media (min-width: 761px) {
-  .veles-feature #drawings .guide-image {
-    max-width: max(14rem, calc((100svh - var(--nav-h) - 96px) * 1024 / 1151));
-  }
-}
+.veles-feature #drawings .guide-image,
 .veles-feature .veles-history-plates {
-  display: grid;
-  align-self: start;
-  gap: 24px;
-  max-width: calc((100svh - var(--nav-h) - 80px) * 0.75);
+  width: min(100%, var(--muzej-sticky-photo-width));
 }
+.veles-feature #drawings .guide-image {
+  aspect-ratio: auto;
+  justify-content: flex-start;
+}
+.veles-feature .veles-history-plates { align-self: start; }
 .veles-feature .veles-history-figure { aspect-ratio: auto; }
-@media (max-width: 760px) {
-  .veles-feature .veles-history-plates { max-width: 480px; }
-}
 @media (min-width: 761px) {
   .veles-feature .feature-title span { display: block; }
 }
