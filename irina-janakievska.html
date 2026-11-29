@@ -1025,15 +1025,14 @@ body.muzej-logo-hidden .site-header .brand-mark {
 <link rel="stylesheet" href="journal-layout.css?v=20261107">
 <style id="irina-end-spacing">
 .journal-layout .article-interview > .article-body:last-of-type{margin-bottom:0}
-.journal-layout .article-interview > .article-photo-credits{margin:40px 0 0}
-.journal-layout .article-photo-credits .photo-credit-note{padding-top:0}
-@media(max-width:760px){.journal-layout .article-interview > .article-photo-credits{margin-top:32px}}
+.journal-layout .article-interview > .article-photo-credits{margin:0}
 </style>
 <link rel="stylesheet" href="article-intro.css?v=20261113-deck-below-fold-2">
 <link rel="stylesheet" href="muzej-header.css?v=20261127-scroll-masthead">
 <script defer src="muzej-header.js?v=20261127-scroll-masthead"></script>
 <link rel="stylesheet" href="muzej-footer-logo.css?v=20261124-editorial">
 <link rel="stylesheet" href="./photo-rails.css?v=20261129-rails">
+<link rel="stylesheet" href="./editorial-sources.css?v=20261129-credits">
 </head>
 <body class="kinfolk-article-hero journal-layout">
 <header class="site-header">
@@ -1112,12 +1111,12 @@ body.muzej-logo-hidden .site-header .brand-mark {
 </section>
   <div class="content-row article-photo-credits">
     <div aria-hidden="true" class="empty-rail"></div>
-    <aside aria-label="Image sources" class="photo-credit-note">
-      <p class="photo-credit-heading">Images</p>
+    <details class="muzej-image-credits">
+      <summary>Image credits</summary>
       <p>Photographs by <a href="https://www.weareflock.com/news/liz-seabrook-the-balkan-kitchen">Liz Seabrook</a> for <em>The Balkan Kitchen</em> (Quadrille, 2024).</p>
       <p><a href="https://thehappyfoodie.co.uk/recipes/sarajevo-style-burek/">Sarajevo-style burek recipe</a> by Irina Janakievska.</p>
       <p>Homepage portrait from <a href="https://www.emilysweetassociates.com/irina-janakievska">Emily Sweet Associates</a>.</p>
-    </aside>
+    </details>
     <div aria-hidden="true" class="empty-tail"></div>
   </div>
 </article>

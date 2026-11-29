@@ -212,13 +212,7 @@ body.muzej-logo-hidden .site-header .brand-mark{transform:translate3d(0,calc(-10
 @media(max-width:700px){.work-heading{padding-top:40px;padding-bottom:35px}}
 @media(prefers-reduced-motion:reduce){.site-header .brand-mark{transition:none;will-change:auto}body.muzej-logo-hidden .site-header .brand-mark{transform:none}}
 
-.work-image-credits{margin-top:36px;font:400 11px/1.6 var(--sans)}
-.work-image-credits summary{cursor:pointer;padding:10px 0}
-.work-image-credits>p{margin-top:18px}
-
-/* Credits share the Sources measure; numbers occupy their own column. */
-.work-image-credits{max-width:520px}
-.work-image-credits>p{font:400 .72rem/1.55 var(--sans)}
+/* Keep artwork numbers aligned in the shared Image credits disclosure. */
 ol.work-credit-list{list-style:none;padding:0;margin:20px 0 0}
 .work-credit-list>li{display:grid;grid-template-columns:2ch minmax(0,1fr);column-gap:16px;align-items:baseline;margin:0;padding:12px 0;border-top:1px solid rgba(17,17,15,.1);font:400 .72rem/1.55 var(--sans)}
 .work-credit-list>li:first-child{border-top:0}

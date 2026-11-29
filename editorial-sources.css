@@ -1,5 +1,5 @@
-/* One Sources treatment for article sections and expandable lists. */
-body main .sources-section.muzej-sources {
+/* Shared treatment for Sources and Image credits. */
+body main :is(.sources-section.muzej-sources, .muzej-image-credits) {
   box-sizing: border-box;
   width: 100%;
   max-width: 520px;
@@ -9,7 +9,7 @@ body main .sources-section.muzej-sources {
   color: #000;
 }
 
-body main .muzej-sources > :is(h2.section-heading, summary) {
+body main :is(.muzej-sources, .muzej-image-credits) > :is(h2.section-heading, summary) {
   max-width: none;
   margin: 0 0 24px;
   padding: 0;
@@ -21,15 +21,15 @@ body main .muzej-sources > :is(h2.section-heading, summary) {
   color: inherit;
 }
 
-body main .muzej-sources > .muzej-source-list {
+body main :is(.muzej-sources, .muzej-image-credits) > .muzej-source-list {
   width: 100%;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-body main .muzej-sources > p,
-body main .muzej-sources > .muzej-source-list > li {
+body main :is(.muzej-sources, .muzej-image-credits) > p,
+body main :is(.muzej-sources, .muzej-image-credits) > .muzej-source-list > li {
   max-width: none;
   margin: 0;
   padding: 11px 0 13px;
@@ -38,24 +38,24 @@ body main .muzej-sources > .muzej-source-list > li {
   color: inherit;
 }
 
-body main .muzej-sources > p + p,
-body main .muzej-sources > .muzej-source-list > li + li {
+body main :is(.muzej-sources, .muzej-image-credits) > p + p,
+body main :is(.muzej-sources, .muzej-image-credits) > .muzej-source-list > li + li {
   border-top: 1px solid rgba(17, 17, 15, .1);
 }
 
-body main .muzej-sources a {
+body main :is(.muzej-sources, .muzej-image-credits) a {
   font: inherit;
   color: inherit;
   text-decoration: none;
 }
 
-body main .muzej-sources a:hover,
-body main .muzej-sources a:focus-visible {
+body main :is(.muzej-sources, .muzej-image-credits) a:hover,
+body main :is(.muzej-sources, .muzej-image-credits) a:focus-visible {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
-body main .muzej-sources-disclosure > summary {
+body main :is(.muzej-sources-disclosure, .muzej-image-credits) > summary {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
@@ -63,14 +63,14 @@ body main .muzej-sources-disclosure > summary {
   list-style: none;
 }
 
-body main .muzej-sources-disclosure:not([open]) > summary { margin-bottom: 0; }
-body main .muzej-sources-disclosure > summary::-webkit-details-marker { display: none; }
-body main .muzej-sources-disclosure > summary::after { content: "+"; }
-body main .muzej-sources-disclosure[open] > summary::after { content: "−"; }
-body main .muzej-sources-disclosure > summary:focus-visible { outline-offset: 4px; }
+body main :is(.muzej-sources-disclosure, .muzej-image-credits):not([open]) > summary { margin-bottom: 0; }
+body main :is(.muzej-sources-disclosure, .muzej-image-credits) > summary::-webkit-details-marker { display: none; }
+body main :is(.muzej-sources-disclosure, .muzej-image-credits) > summary::after { content: "+"; }
+body main :is(.muzej-sources-disclosure, .muzej-image-credits)[open] > summary::after { content: "−"; }
+body main :is(.muzej-sources-disclosure, .muzej-image-credits) > summary:focus-visible { outline-offset: 4px; }
 
 @media (max-width: 760px) {
-  body main .muzej-sources > :is(h2.section-heading, summary) {
+  body main :is(.muzej-sources, .muzej-image-credits) > :is(h2.section-heading, summary) {
     margin-bottom: 22px;
     font-size: 26px;
   }
