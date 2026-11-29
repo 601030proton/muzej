@@ -20,9 +20,9 @@
   skopje: {
    href: './skopje-at-night.html',
    title: 'Skopje at Night',
-   poster: './Assets/Skopje%20at%20Night/skopje-kale-poster.webp',
-   video: './Assets/Skopje%20at%20Night/skopje-kale-homepage.mp4',
-   alt: 'A drone view of the stone walls of Kale Fortress in Skopje',
+   poster: './Assets/Skopje%20at%20Night/skopje-vardar-after-dark.webp',
+   video: './Assets/Skopje%20at%20Night/skopje-vardar-after-dark.mp4',
+   alt: 'Bridge lights and a fountain reflected in the Vardar after dark',
    deck: 'Independent clubs, DIY gigs, and late-night food in Skopje.'
   }
  };
