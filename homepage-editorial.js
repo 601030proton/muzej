@@ -20,9 +20,9 @@
   skopje: {
    href: './skopje-at-night.html',
    title: 'Skopje at Night',
-   poster: './Assets/Skopje%20at%20Night/skopje-vardar-after-dark.webp',
-   video: './Assets/Skopje%20at%20Night/skopje-vardar-after-dark.mp4',
-   alt: 'Bridge lights and a fountain reflected in the Vardar after dark',
+   poster: './Assets/Skopje%20at%20Night/skopje-night-aerial-poster.webp',
+   video: './Assets/Skopje%20at%20Night/skopje-night-aerial-loop.mp4',
+   alt: 'An aerial view of Skopje’s illuminated bridges and the Vardar at night',
    deck: 'Independent clubs, DIY gigs, and late-night food in Skopje.'
   }
  };
