@@ -3,7 +3,7 @@
  const guides = {
   prespa: {
    href: './prespa.html',
-   title: 'Prespa',
+   title: 'Prespa in Summer',
    poster: './Assets/Prespa/prespa-village-poster.webp',
    video: './Assets/Prespa/prespa-village-soft-loop.mp4',
    alt: 'A village above Lake Prespa with mountains beyond',
