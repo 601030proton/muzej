@@ -1,0 +1,66 @@
+/* Article photo rails share Denes's 420 × 560 portrait frame. */
+:root {
+  --muzej-photo-rail-width: 420px;
+  --muzej-sticky-photo-width: min(var(--muzej-photo-rail-width), calc(75svh - 142.5px));
+}
+
+@media (max-width: 760px) {
+  :root { --muzej-sticky-photo-width: var(--muzej-photo-rail-width); }
+
+  main .scene-photo-rail {
+    grid-auto-columns: min(100%, var(--muzej-photo-rail-width));
+  }
+}
+
+/* Older templates size the figure against their grid or against the source image. */
+main :is(
+  .article-body-media:has(img), .profile-rail, .radio-rail > figure:has(img),
+  .work-artist:has(img), .watch-rail-image, .book-cover-figure,
+  .guide-image:not(:has([class$="-plate-pair"])), .ranking-media
+) {
+  width: min(100%, var(--muzej-sticky-photo-width)) !important;
+  min-width: 0;
+  max-width: none !important;
+  max-height: none;
+  box-sizing: border-box;
+}
+
+main :is(
+  .article-body-media, .profile-rail, .radio-rail > figure,
+  .work-artist, .watch-rail-image, .book-cover-figure,
+  .guide-image:not(:has([class$="-plate-pair"])), .ranking-media
+) img {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0;
+  max-height: none !important;
+  aspect-ratio: 3 / 4 !important;
+  object-fit: cover !important;
+  object-position: var(--image-position, center);
+  flex-shrink: 0;
+}
+
+/* Keep image wrappers and zoom buttons at the same ratio as the image. */
+main :is(
+  .article-body-media > .chorapi-photo-frame, .profile-rail > .plate-media,
+  .guide-image:not(:has([class$="-plate-pair"])) .image-open,
+  .ranking-media > .ranking-media-frame
+) {
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 3 / 4 !important;
+}
+
+/* Keep complete works, printed covers, and reference drawings inside the frame. */
+main :is(
+  .book-cover-figure, .chorapi-photo-frame, .galika-poster-note,
+  .sacred-art-page .radio-rail, .vangel-catalog-work,
+  .radio-article-page .radio-rail figure:not(.radio-studio-photo),
+  .guide-image:not([class*="-full-plate"]), .skopje-building-row .guide-image,
+  .skopje-building-row .article-body-media, .ohrid-article .article-body-media
+) img {
+  object-fit: contain !important;
+  object-position: center;
+}
