@@ -1150,13 +1150,17 @@ dialog::backdrop{background:#fff}.viewer-bar{display:flex;justify-content:space-
   align-content: center;
   min-height: 0;
 }
+.makedonium-feature .makedonium-drawings {
+  width: min(100%, var(--muzej-sticky-photo-width));
+  aspect-ratio: auto;
+  justify-content: flex-start;
+}
 .makedonium-feature .makedonium-plate-pair { gap: clamp(8px, 1vw, 16px); }
 .makedonium-feature .makedonium-plate .image-open {
   width: 100%;
   aspect-ratio: var(--image-ratio);
   position: relative;
 }
-.makedonium-feature .makedonium-plate-pair .image-open,
 .makedonium-feature .makedonium-portrait-art .image-open { width: 82%; }
 .makedonium-feature .makedonium-plate .image-open > img {
   position: absolute;
@@ -1178,7 +1182,6 @@ dialog::backdrop{background:#fff}.viewer-bar{display:flex;justify-content:space-
   font: 400 11px/1.5 Helvetica, Arial, sans-serif;
   color: #000;
 }
-.makedonium-feature .makedonium-plate-pair + figcaption,
 .makedonium-feature .makedonium-portrait-art figcaption { margin-inline: 9%; }
 
 .makedonium-feature .guide-image.makedonium-full-plate {
@@ -1200,8 +1203,6 @@ dialog::backdrop{background:#fff}.viewer-bar{display:flex;justify-content:space-
 }
 @media (max-width: 640px) {
   .makedonium-feature .guide-image.makedonium-full-plate { max-width: 480px; }
-  .makedonium-feature .makedonium-plate-pair .image-open { width: 76%; }
-  .makedonium-feature .makedonium-plate-pair + figcaption { margin-inline: 12%; }
 }
 </style>
 <link rel="stylesheet" href="./photo-rails.css?v=20261129-rails">
@@ -1267,7 +1268,7 @@ dialog::backdrop{background:#fff}.viewer-bar{display:flex;justify-content:space-
 <section class="guide-entry" id="drawings" aria-labelledby="drawings-title">
 <header class="guide-entry-head"><span class="guide-number" aria-hidden="true">02</span><h2 class="guide-heading" id="drawings-title">Design and construction</h2></header>
 <div class="guide-entry-grid">
-<figure class="guide-image makedonium-figure">
+<figure class="guide-image makedonium-figure makedonium-drawings">
 <div class="makedonium-plate makedonium-plate-pair">
 <button type="button" class="image-open" data-open-image style="--image-ratio: 2000 / 1420" data-image-caption="Working sketch, 1971. Felt-tip pen and pencil on tracing paper. Grabul Family Archive, MoMA." aria-label="Enlarge the 1971 working sketch of the dome and its openings"><img src="./Assets/Makedonium/sketch-1971.jpg" alt="the 1971 working sketch of the dome and its openings" width="2000" height="1420" loading="lazy" decoding="async"></button>
 <button type="button" class="image-open" data-open-image style="--image-ratio: 2000 / 1414" data-image-caption="Competition perspective, 1972. Ink and charcoal on paper. Grabul Family Archive, MoMA." aria-label="Enlarge the 1972 competition perspective showing the monument set back from the foreground"><img src="./Assets/Makedonium/perspective-1972.jpg" alt="the 1972 competition perspective showing the monument set back from the foreground" width="2000" height="1414" loading="lazy" decoding="async"></button>
