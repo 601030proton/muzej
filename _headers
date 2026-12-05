@@ -1,0 +1,6 @@
+/shop
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+/shop.html
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+/Assets/Shop/*
+  Cache-Control: public, max-age=31536000, immutable
