@@ -72,6 +72,12 @@
   height: 72%;
 }
 
+/* Rusalii tee photo sits optically low against the centred gallery arrows;
+   a small upward nudge lines it up with them. */
+.shop-product--rusalii .shop-enlarge img {
+  translate: 0 -3%;
+}
+
 .shop-plate--worn .shop-enlarge img {
   align-self: end;
   width: 100%;
