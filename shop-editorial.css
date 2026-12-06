@@ -73,9 +73,16 @@
 }
 
 /* Rusalii tee photo sits optically low against the centred gallery arrows;
-   a small upward nudge lines it up with them. */
+   a small upward nudge lines it up with them. The portrait photo is taller
+   than the wide plate above 640px, so it needs a bigger lift there. */
 .shop-product--rusalii .shop-enlarge img {
-  translate: 0 -5%;
+  translate: 0 -6%;
+}
+
+@media (min-width: 641px) {
+  .shop-product--rusalii .shop-enlarge img {
+    translate: 0 -17%;
+  }
 }
 
 .shop-plate--worn .shop-enlarge img {
