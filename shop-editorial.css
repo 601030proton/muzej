@@ -72,15 +72,20 @@
   height: 72%;
 }
 
-/* Rusalii tee photo sits optically low against the centred gallery arrows;
-   a small upward nudge lines it up with them. The portrait photo is taller
-   than the wide plate above 640px, so it needs a bigger lift there. */
-.shop-product--rusalii .shop-enlarge img {
+/* The tee photos are portrait (3:4) inside a wider plate, so they sit
+   optically low against the centred gallery arrows; nudge them up to line
+   up. Above 640px the portrait photo is taller than the wide plate, so it
+   needs a bigger lift there. */
+.shop-product--rusalii .shop-enlarge img,
+.shop-product--makedonium .shop-enlarge img,
+.shop-product--skopje-venus .shop-enlarge img {
   translate: 0 -6%;
 }
 
 @media (min-width: 641px) {
-  .shop-product--rusalii .shop-enlarge img {
+  .shop-product--rusalii .shop-enlarge img,
+  .shop-product--makedonium .shop-enlarge img,
+  .shop-product--skopje-venus .shop-enlarge img {
     translate: 0 -17%;
   }
 }
