@@ -88,6 +88,12 @@
   .shop-product--skopje-venus .shop-enlarge img {
     translate: 0 -17%;
   }
+
+  /* The Ajvar hat plate is already centred on phones; on wider screens its
+     photo sits low and clips the base of the cap. */
+  .shop-product--ajvar .shop-enlarge img {
+    translate: 0 -11.5%;
+  }
 }
 
 .shop-plate--worn .shop-enlarge img {
