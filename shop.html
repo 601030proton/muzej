@@ -366,16 +366,6 @@
                   <img src="./Assets/Shop/rusalii-front-new.png" alt="Front of the white Rusalii Tee with a photograph of sword dancers." width="1000" height="1000" decoding="async" fetchpriority="high">
                 </a>
               </figure>
-              <figure class="shop-plate" hidden>
-                <a class="shop-enlarge" href="./Assets/Shop/muzej-tee-back.webp" aria-label="Enlarge back view of the Rusalii Tee">
-                  <img src="./Assets/Shop/muzej-tee-back.webp" alt="Small Muzej wordmark beneath the back collar of the white Rusalii Tee." width="1000" height="1000" decoding="async" loading="lazy">
-                </a>
-              </figure>
-              <div class="shop-gallery-controls" role="group" aria-label="Rusalii Tee photographs" hidden>
-                <button type="button" data-step="-1" aria-label="Previous photo"></button>
-                <button type="button" data-step="1" aria-label="Next photo"></button>
-              </div>
-              <span class="shop-gallery-status" role="status"></span>
             </div>
             <h2 class="shop-product-heading" id="rusalii-title">
               <a href="https://muzej-shop.fourthwall.com/products/rusalii"><span>Rusalii Tee</span><span class="shop-price">$35</span></a>
@@ -389,16 +379,6 @@
                   <img src="./Assets/Shop/makedonium-front-new.png" alt="Front of the white Makedonium Tee with a black-and-white print of the monument." width="1000" height="1000" decoding="async">
                 </a>
               </figure>
-              <figure class="shop-plate" hidden>
-                <a class="shop-enlarge" href="./Assets/Shop/muzej-tee-back.webp" aria-label="Enlarge back view of the Makedonium Tee">
-                  <img src="./Assets/Shop/muzej-tee-back.webp" alt="Small Muzej wordmark beneath the back collar of the white Makedonium Tee." width="1000" height="1000" decoding="async" loading="lazy">
-                </a>
-              </figure>
-              <div class="shop-gallery-controls" role="group" aria-label="Makedonium Tee photographs" hidden>
-                <button type="button" data-step="-1" aria-label="Previous photo"></button>
-                <button type="button" data-step="1" aria-label="Next photo"></button>
-              </div>
-              <span class="shop-gallery-status" role="status"></span>
             </div>
             <h2 class="shop-product-heading" id="makedonium-title">
               <a href="https://muzej-shop.fourthwall.com/products/makedonium"><span>Makedonium Tee</span><span class="shop-price">$35</span></a>
@@ -412,21 +392,6 @@
                   <img src="./Assets/Shop/ajvar-front.png?v=20261205-0fe9499" alt="Burgundy corduroy cap with ajvar embroidered in gold." width="1000" height="1000" decoding="async" loading="lazy">
                 </a>
               </figure>
-              <figure class="shop-plate" hidden>
-                <a class="shop-enlarge" href="./Assets/Shop/ajvar-back.webp" aria-label="Enlarge back view of the Ajvar Hat">
-                  <img src="./Assets/Shop/ajvar-back.webp" alt="Back of the burgundy Ajvar Hat with adjustable strap and metal buckle." width="1000" height="1000" decoding="async" loading="lazy">
-                </a>
-              </figure>
-              <figure class="shop-plate shop-plate--worn" hidden>
-                <a class="shop-enlarge" href="./Assets/Shop/ajvar-worn.webp" aria-label="Enlarge on model view of the Ajvar Hat">
-                  <img src="./Assets/Shop/ajvar-worn.webp" alt="Ajvar Hat worn with an olive jacket." width="1000" height="1000" decoding="async" loading="lazy">
-                </a>
-              </figure>
-              <div class="shop-gallery-controls" role="group" aria-label="Ajvar Hat photographs" hidden>
-                <button type="button" data-step="-1" aria-label="Previous photo"></button>
-                <button type="button" data-step="1" aria-label="Next photo"></button>
-              </div>
-              <span class="shop-gallery-status" role="status"></span>
             </div>
             <h2 class="shop-product-heading" id="ajvar-title">
               <a href="https://muzej-shop.fourthwall.com/products/ajvar-hat"><span>Ajvar Hat</span><span class="shop-price">$29</span></a>
@@ -440,16 +405,6 @@
                   <img src="./Assets/Shop/venus-front-new.png" alt="Front of the white Skopje Venus Tee with a black-and-white excavation photograph." width="1000" height="1000" decoding="async" loading="lazy">
                 </a>
               </figure>
-              <figure class="shop-plate" hidden>
-                <a class="shop-enlarge" href="./Assets/Venus/skopje-venus-tee-back.webp" aria-label="Enlarge back view of the Skopje Venus Tee">
-                  <img src="./Assets/Venus/skopje-venus-tee-back.webp" alt="SKOPJE VENUS lettering below the back collar of the white tee." width="1000" height="1000" decoding="async" loading="lazy">
-                </a>
-              </figure>
-              <div class="shop-gallery-controls" role="group" aria-label="Skopje Venus Tee photographs" hidden>
-                <button type="button" data-step="-1" aria-label="Previous photo"></button>
-                <button type="button" data-step="1" aria-label="Next photo"></button>
-              </div>
-              <span class="shop-gallery-status" role="status"></span>
             </div>
             <h2 class="shop-product-heading" id="skopje-venus-title">
               <a href="https://muzej-shop.fourthwall.com/products/skopje-venus"><span>Skopje Venus Tee</span><span class="shop-price">$35</span></a>
@@ -530,23 +485,6 @@
     </script>
     <script>
 
-
-      document.querySelectorAll('.shop-gallery').forEach((gallery) => {
-        const photos = Array.from(gallery.querySelectorAll('.shop-plate'));
-        const controls = gallery.querySelector('.shop-gallery-controls');
-        const status = gallery.querySelector('.shop-gallery-status');
-        let current = 0;
-
-        for (const button of controls.querySelectorAll('button')) {
-          button.addEventListener('click', () => {
-            photos[current].hidden = true;
-            current = (current + Number(button.dataset.step) + photos.length) % photos.length;
-            photos[current].hidden = false;
-            status.textContent = photos[current].querySelector('img').alt;
-          });
-        }
-        controls.hidden = false;
-      });
 
       const zoom = document.querySelector('.shop-zoom');
       if (typeof zoom.showModal === 'function') {
