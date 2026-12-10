@@ -244,30 +244,39 @@
 }
 
 
-/* Rusalii: two views share one fixed image frame; fade to the on-model view on hover. */
-.shop-product--rusalii .shop-enlarge--hover-pair img {
+/* Rusalii product image swaps on hover; clicking the image goes to Fourthwall. */
+.shop-product--rusalii .shop-image-swap {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  place-items: center;
+  cursor: pointer;
+}
+.shop-product--rusalii .shop-image-swap img {
   grid-area: 1 / 1;
+  display: block;
+  width: 84%;
+  height: 84%;
+  object-fit: contain;
+  translate: 0 -17%;
   transition: opacity 260ms ease;
-  transform: none;
 }
-.shop-product--rusalii .shop-enlarge--hover-pair .shop-image-primary {
-  opacity: 1;
+.shop-product--rusalii .shop-image-swap .shop-image-primary { opacity: 1; }
+.shop-product--rusalii .shop-image-swap .shop-image-hover { opacity: 0; }
+
+@media (max-width: 640px) {
+  .shop-product--rusalii .shop-image-swap img { translate: 0 -6%; }
 }
-.shop-product--rusalii .shop-enlarge--hover-pair .shop-image-hover {
-  opacity: 0;
-}
+
 @media (hover: hover) and (pointer: fine) {
-  .shop-product--rusalii .shop-enlarge--hover-pair:hover .shop-image-primary,
-  .shop-product--rusalii .shop-enlarge--hover-pair:focus-visible .shop-image-primary {
-    opacity: 0;
-  }
-  .shop-product--rusalii .shop-enlarge--hover-pair:hover .shop-image-hover,
-  .shop-product--rusalii .shop-enlarge--hover-pair:focus-visible .shop-image-hover {
-    opacity: 1;
-  }
+  .shop-product--rusalii .shop-image-swap:hover .shop-image-primary,
+  .shop-product--rusalii .shop-image-swap:focus-visible .shop-image-primary { opacity: 0; }
+  .shop-product--rusalii .shop-image-swap:hover .shop-image-hover,
+  .shop-product--rusalii .shop-image-swap:focus-visible .shop-image-hover { opacity: 1; }
 }
+
 @media (prefers-reduced-motion: reduce) {
-  .shop-product--rusalii .shop-enlarge--hover-pair img {
-    transition: none;
-  }
+  .shop-product--rusalii .shop-image-swap img { transition: none; }
 }
