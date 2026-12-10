@@ -242,3 +242,32 @@
     transition: none;
   }
 }
+
+
+/* Rusalii: two views share one fixed image frame; fade to the on-model view on hover. */
+.shop-product--rusalii .shop-enlarge--hover-pair img {
+  grid-area: 1 / 1;
+  transition: opacity 260ms ease;
+  transform: none;
+}
+.shop-product--rusalii .shop-enlarge--hover-pair .shop-image-primary {
+  opacity: 1;
+}
+.shop-product--rusalii .shop-enlarge--hover-pair .shop-image-hover {
+  opacity: 0;
+}
+@media (hover: hover) and (pointer: fine) {
+  .shop-product--rusalii .shop-enlarge--hover-pair:hover .shop-image-primary,
+  .shop-product--rusalii .shop-enlarge--hover-pair:focus-visible .shop-image-primary {
+    opacity: 0;
+  }
+  .shop-product--rusalii .shop-enlarge--hover-pair:hover .shop-image-hover,
+  .shop-product--rusalii .shop-enlarge--hover-pair:focus-visible .shop-image-hover {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .shop-product--rusalii .shop-enlarge--hover-pair img {
+    transition: none;
+  }
+}
