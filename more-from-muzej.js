@@ -59,7 +59,7 @@
       title: "Swallows (Ластовици)",
       kicker: "Poetry",
       dek: "Blaže Koneski, translated by Kristian Josifoski.",
-      image: "./Assets/Swallows/swallows.png",
+      image: "./Assets/Homepage/swallows.webp",
       alt: "Violet and orange twilight above layers of dark mountain ridges.",
       position: "center center"
     },
@@ -109,7 +109,7 @@
       title: "Peppers (Пиперки)",
       kicker: "Poetry",
       dek: "Blaže Koneski’s depiction of Prilep’s markets and winter food preparations, translated by Kristian Josifoski.",
-      image: "./Assets/Peppers/peppers.png",
+      image: "./Assets/Homepage/peppers.webp",
       alt: "Red peppers drying from a balcony above a garden.",
       position: "center top"
     },
@@ -219,7 +219,7 @@
       title: "Prespa",
       kicker: "Travel | Weekend Guide",
       dek: "A lake region of villages, mountain roads, beaches, wetlands, and quiet continuity.",
-      image: "./Assets/prespa-hero.jpeg",
+      image: "./Assets/Homepage/prespa-hero.webp",
       alt: "Lake Prespa shoreline in soft evening light.",
       position: "center center"
     },

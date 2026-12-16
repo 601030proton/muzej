@@ -6,6 +6,7 @@ body main :is(.sources-section.muzej-sources, .muzej-image-credits) {
   margin: 64px 0 0;
   padding: 20px 0 0;
   border-top: 1px solid #11110f;
+  overflow-wrap: anywhere;
   color: #000;
 }
 

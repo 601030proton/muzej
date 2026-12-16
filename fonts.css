@@ -55,7 +55,8 @@
 /* Shared article body typography. Keep display, captions and metadata independent. */
 :root{--muzej-body-family:"plantin",Georgia,serif;--muzej-body-size:22px;--muzej-body-leading:1.55;--article-serif:var(--muzej-body-family)!important}
 :is(.body-block,.body-copy,.watch-prose,.poem-text,.guide-copy,.itinerary-entry-body,.ranking-details-body){font-family:var(--muzej-body-family)!important}
-:is(.body-block,.body-copy,.poem-text,.guide-copy,.itinerary-entry-body,.ranking-details-body)>p:not([class]),
+body main :is(.body-block,.body-copy)>p,
+:is(.poem-text,.guide-copy,.itinerary-entry-body,.ranking-details-body)>p:not([class]),
 .watch-prose>p,
 .dodole-context>p,
 .guide-intro>p,
@@ -138,4 +139,18 @@ body main h1.muzej-article-title.muzej-title-compact {
   body main h1.muzej-article-title { font-size: clamp(30px, 8.2vw, 42px) !important; }
   body main h1.muzej-article-title.muzej-title-focus { font-size: clamp(30px, 8vw, 42px) !important; }
   body main h1.muzej-article-title.muzej-title-compact { font-size: clamp(30px, 7vw, 38px) !important; }
+}
+
+/* Photograph captions use the same reading scale across article templates. */
+body main:has(h1.muzej-article-title) figure > figcaption:not(.gallery-caption) {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+  font-size: 11px !important;
+  line-height: 1.5 !important;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 760px) {
+  body main:has(h1.muzej-article-title) figure > figcaption:not(.gallery-caption) {
+    font-size: 10px !important;
+  }
 }
