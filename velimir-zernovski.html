@@ -13,22 +13,18 @@
 <meta property="og:image" content="https://muzej.co/Assets/Zernovski/pieta-installation-wide.webp">
 <link rel="icon" href="./Assets/Muzej%20Logo/MuzejNewWord.png" type="image/png">
 <link rel="stylesheet" href="fonts.css?v=20261124-editorial">
-<link rel="stylesheet" href="focus.css?v=20261125-work-references">
+<link rel="stylesheet" href="focus.css?v=20261125-fit-controls">
 <link rel="stylesheet" href="muzej-header.css?v=20261127-scroll-masthead">
 <script defer src="muzej-header.js?v=20261127-scroll-masthead"></script>
 <link rel="stylesheet" href="muzej-footer-logo.css?v=20261124-editorial">
 <link rel="stylesheet" href="more-from-muzej.css?v=20261124-editorial">
 <script defer src="more-from-muzej.js?v=20261124-editorial"></script>
-<style>
-  .work-image-button img, .work-thumb img, .work-card img { filter: none; }
-  .work-card-image img { width: 100%; height: 100%; object-fit: contain; }
-  .work-card-image { height: auto; aspect-ratio: 3 / 2; }
-</style>
-<script defer src="focus.js?v=20261125-work-references"></script>
+<script defer src="focus.js?v=20261125-fit-controls"></script>
 <link rel="stylesheet" href="./editorial-sources.css?v=20261129-credits">
 <script defer src="./editorial-sources.js?v=20261129-disclosure"></script>
 </head>
 <body class="focus-page">
+<svg class="focus-filters" width="0" height="0" aria-hidden="true"><defs><filter id="focus-pink" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values=".2126 .7152 .0722 0 0 .2126 .7152 .0722 0 0 .2126 .7152 .0722 0 0 0 0 0 1 0"/><feComponentTransfer><feFuncR type="table" tableValues="0.68 1"/><feFuncG type="table" tableValues="0.38 1"/><feFuncB type="table" tableValues="0.16 1"/></feComponentTransfer></filter></defs></svg>
 <a class="skip-link" href="#main-content">Skip to article</a>
 <header class="site-header">
   <div class="shell header-frame">
@@ -42,8 +38,8 @@
 
 <main id="main-content">
 <article aria-labelledby="pieta-title">
-<header class="work-heading focus-frame"><div><p class="work-series">Focus</p><h1 class="muzej-article-title muzej-title-focus" id="pieta-title" style="font-size:clamp(32px,4.4vw,64px);">Velimir Zernovski at the Venice Biennale</h1></div></header>
-<section class="work-gallery work-gallery--viewport-fit focus-frame" id="works" aria-label="Images accompanying Pietà in the Emergency Blankets" tabindex="0">
+<header class="work-heading focus-frame"><div><p class="work-series">Focus</p><h1 class="muzej-article-title muzej-title-focus" id="pieta-title" style="font-size:clamp(32px,4.4vw,64px);max-width:38ch;margin-inline:auto;text-wrap:balance;">Velimir Zernovski at the Venice Biennale</h1></div></header>
+<section class="work-gallery work-gallery--viewport-fit focus-frame" id="works" data-fit-controls style="--work-gallery-top-space: 385px; --work-gallery-min-width: 180px;" aria-label="Images accompanying Pietà in the Emergency Blankets" tabindex="0">
   <div class="work-stage">
     <button class="work-arrow work-previous" type="button" aria-label="Previous image">←</button>
     <button class="work-image-button" type="button" aria-label="Enlarge current image"><img id="work-image" src="./Assets/Zernovski/pieta-installation-wide.webp" alt="Zernovski’s figures wrapped in gold emergency blankets at the former Buon Pastore chapel in Venice." width="1536" height="1024" fetchpriority="high"></button>
