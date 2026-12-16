@@ -485,3 +485,45 @@ main .focus .home-story-headline {
   .reading-grid .story-copy { padding: 0; }
   .section .reading-grid .story .home-story-headline { font-size: clamp(20px, 5.6vw, 25px); }
 }
+
+/* Keep the lead prominent and bring both supporting stories into view on phones. */
+@media (max-width: 700px) {
+  .home-opening {
+    padding-block: 10px 0;
+    gap: 25px;
+  }
+
+  .opening-lead { row-gap: 12px; }
+  .opening-lead h1 {
+    font-size: clamp(32px, 9.25vw, 44px);
+    line-height: 1.02;
+    margin-block: 8px;
+  }
+
+  .opening-stories {
+    gap: 0;
+    padding-top: 0;
+  }
+
+  .opening-story {
+    grid-template-columns: minmax(0, 1fr) clamp(92px, 28vw, 132px);
+    grid-template-areas:
+      "eyebrow image"
+      "title image"
+      "deck image";
+    column-gap: 16px;
+    align-items: start;
+    align-content: center;
+    padding-block: 17px;
+  }
+
+  .opening-story > .eyebrow { margin-top: 0; }
+  .opening-story-image { align-self: center; }
+  .opening-story h2 {
+    font-size: clamp(21px, 5.7vw, 26px);
+    margin: 4px 0;
+  }
+  .opening-story-deck { font-size: 15px; }
+  .opening-story + .opening-story { padding-block: 17px; }
+  .home-opening + .selected { margin-top: 36px; }
+}
