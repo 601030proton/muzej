@@ -1134,7 +1134,6 @@ body.ossuary-feature .feature-media .image-open img {
   object-fit: cover !important;
   object-position: center !important;
 }
-.ossuary-feature .feature-media figcaption { margin-top: 10px; }
 @media (max-width: 760px) {
   .ossuary-feature .feature-media .image-open { width: min(100%, 410px); }
 }
@@ -1143,15 +1142,16 @@ body.ossuary-feature .feature-media .image-open img {
 .ossuary-feature .ossuary-figure { margin: 0; min-height: 0; }
 .ossuary-feature .ossuary-plate .image-open {
   position: relative;
-  aspect-ratio: var(--image-ratio) !important;
+  aspect-ratio: 3 / 4 !important;
 }
-.ossuary-feature .ossuary-plate .image-open > img {
+body.ossuary-feature main .ossuary-figure .ossuary-plate .image-open > img {
   position: absolute;
   inset: 0;
   display: block;
   width: 100%;
-  height: 100%;
-  object-fit: contain;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center;
 }
 .ossuary-feature .ossuary-figure figcaption { display: grid; gap: 5px; }
 </style>
@@ -1178,7 +1178,7 @@ body.ossuary-feature .feature-media .image-open img {
 <h1 class="muzej-article-title feature-title">The Kavadarci Ossuary</h1>
 </div>
 <div class="feature-scroll-column">
-<figure class="feature-media"><button type="button" class="image-open" data-open-image style="--image-ratio: 1280 / 853" data-image-caption="The memorial tower seen from below, with the two projecting concrete tiers above its entrance. Photograph 44martin88." aria-label="Enlarge photograph: The memorial tower seen from below, with the two projecting concrete tiers above its entrance."><img src="./Assets/Kavadarci-Ossuary/tower.webp" alt="The memorial tower seen from below, with the two projecting concrete tiers above its entrance." width="1280" height="853" fetchpriority="high" decoding="async"></button><figcaption>The memorial tower seen from below, with the two projecting concrete tiers above its entrance. <span>Photograph <a href="https://commons.wikimedia.org/wiki/File:Kosturnica1.jpg">44martin88</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</span></figcaption></figure>
+<figure class="feature-media"><button type="button" class="image-open" data-open-image style="--image-ratio: 1280 / 853" data-image-caption="The memorial tower seen from below, with the two projecting concrete tiers above its entrance. Photograph 44martin88." aria-label="Enlarge photograph: The memorial tower seen from below, with the two projecting concrete tiers above its entrance."><img src="./Assets/Kavadarci-Ossuary/tower.webp" alt="The memorial tower seen from below, with the two projecting concrete tiers above its entrance." width="1280" height="853" fetchpriority="high" decoding="async"></button></figure>
 <p class="feature-deck">Petar Muličkovski’s memorial to the wartime dead of Tikveš takes the form of a house in concrete.</p>
 <div class="guide-intro"><p>At the top of the city park in Kavadarci, a narrow concrete shaft carries two tiers that project above the entrance. Completed in 1976, the ossuary commemorates local Partisan fighters and victims of wartime persecution. A sunken court lies beside the tower, on the same hill overlooking the town and the Tikveš basin.<sup class="refs"><a href="#source-1">1</a>, <a href="#source-2">2</a>, <a href="#source-3">3</a></sup></p></div>
 </div>
@@ -1197,7 +1197,7 @@ body.ossuary-feature .feature-media .image-open img {
 <header class="guide-entry-head"><span class="guide-number" aria-hidden="true">01</span><h2 class="guide-heading" id="approach-title">The tower and the court</h2></header>
 <div class="guide-entry-grid">
 <figure class="guide-image ossuary-figure ossuary-color-plate">
-<div class="ossuary-plate"><button type="button" class="image-open" data-open-image style="--image-ratio: 1280 / 720" data-image-caption="The central path leads towards the tower and the low walls of the court. Photograph Zdravko." aria-label="Enlarge photograph: The central path leads towards the tower and the low walls of the court."><img src="./Assets/Kavadarci-Ossuary/approach.webp" alt="The central path leads towards the tower and the low walls of the court." width="1280" height="720" loading="lazy" decoding="async"></button></div>
+<div class="ossuary-plate"><button type="button" class="image-open" data-open-image data-image-caption="The central path leads towards the tower and the low walls of the court. Photograph Zdravko." aria-label="Enlarge photograph: The central path leads towards the tower and the low walls of the court."><img src="./Assets/Kavadarci-Ossuary/approach.webp" alt="The central path leads towards the tower and the low walls of the court." width="1280" height="720" loading="lazy" decoding="async"></button></div>
 <figcaption>The central path leads towards the tower and the low walls of the court. <span>Photograph <a href="https://commons.wikimedia.org/wiki/File:Kosturnica_Kavadarci.jpg">Zdravko</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</span></figcaption>
 </figure>
 <div class="guide-copy"><div class="guide-prose">
@@ -1210,7 +1210,7 @@ body.ossuary-feature .feature-media .image-open img {
 <header class="guide-entry-head"><span class="guide-number" aria-hidden="true">02</span><h2 class="guide-heading" id="house-title">A house in concrete</h2></header>
 <div class="guide-entry-grid">
 <figure class="guide-image ossuary-figure ossuary-color-plate">
-<div class="ossuary-plate"><button type="button" class="image-open" data-open-image style="--image-ratio: 1280 / 960" data-image-caption="The tower seen beyond the park planting, with the relief band below its upper edge. Photograph vesnickamarkovska." aria-label="Enlarge photograph: The tower seen beyond the park planting, with the relief band below its upper edge."><img src="./Assets/Kavadarci-Ossuary/profile.webp" alt="The tower seen beyond the park planting, with the relief band below its upper edge." width="1280" height="960" loading="lazy" decoding="async"></button></div>
+<div class="ossuary-plate"><button type="button" class="image-open" data-open-image data-image-caption="The tower seen beyond the park planting, with the relief band below its upper edge. Photograph vesnickamarkovska." aria-label="Enlarge photograph: The tower seen beyond the park planting, with the relief band below its upper edge."><img src="./Assets/Kavadarci-Ossuary/profile.webp" alt="The tower seen beyond the park planting, with the relief band below its upper edge." width="1280" height="960" loading="lazy" decoding="async"></button></div>
 <figcaption>The tower seen beyond the park planting, with the relief band below its upper edge. <span>Photograph <a href="https://commons.wikimedia.org/wiki/File:The_ossuary_monument_in_Kavadarci.jpg">vesnickamarkovska</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</span></figcaption>
 </figure>
 <div class="guide-copy"><div class="guide-prose">
@@ -1223,7 +1223,7 @@ body.ossuary-feature .feature-media .image-open img {
 <header class="guide-entry-head"><span class="guide-number" aria-hidden="true">03</span><h2 class="guide-heading" id="remembrance-title">The names and the burial chamber</h2></header>
 <div class="guide-entry-grid">
 <figure class="guide-image ossuary-figure ossuary-color-plate">
-<div class="ossuary-plate"><button type="button" class="image-open" data-open-image style="--image-ratio: 1280 / 853" data-image-caption="Engraved memorial plaques mounted against the concrete wall. Photograph 44martin88." aria-label="Enlarge photograph: Engraved memorial plaques mounted against the concrete wall."><img src="./Assets/Kavadarci-Ossuary/inscriptions.webp" alt="Engraved memorial plaques mounted against the concrete wall." width="1280" height="853" loading="lazy" decoding="async"></button></div>
+<div class="ossuary-plate"><button type="button" class="image-open" data-open-image data-image-caption="Engraved memorial plaques mounted against the concrete wall. Photograph 44martin88." aria-label="Enlarge photograph: Engraved memorial plaques mounted against the concrete wall."><img src="./Assets/Kavadarci-Ossuary/inscriptions.webp" alt="Engraved memorial plaques mounted against the concrete wall." width="1280" height="853" loading="lazy" decoding="async"></button></div>
 <figcaption>Engraved memorial plaques mounted against the concrete wall. <span>Photograph <a href="https://commons.wikimedia.org/wiki/File:Zrtvinafashizmot_kosturnica_(3).jpg">44martin88</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</span></figcaption>
 </figure>
 <div class="guide-copy"><div class="guide-prose">
@@ -1242,7 +1242,8 @@ body.ossuary-feature .feature-media .image-open img {
 <li id="source-5">5. <a href="https://rtk.mk/preview.php?id=4684">RTK, archival photograph and account of the 1976 unveiling</a>.</li>
 <li id="source-6">6. <a href="https://kanal5.com.mk/se-chistat-spomen-obelezhjata-vo-kavadarci/a748061">Kanal 5, maintenance of Kavadarci monuments, 4 April 2026</a>.</li>
 </ul>
-<p>Photographs are resized and encoded as WebP. The lead photograph is displayed in a portrait crop.</p>
+<p>Hero photograph: The memorial tower seen from below, with the two projecting concrete tiers above its entrance. <span>Photograph <a href="https://commons.wikimedia.org/wiki/File:Kosturnica1.jpg">44martin88</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</span></p>
+<p>Photographs are resized, encoded as WebP, and displayed in portrait crops. Open an image to see the full frame.</p>
 </details>
 </article>
 </div>

@@ -18,6 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
+<link rel="preload" href="https://use.typekit.net/af/73d2e3/00000000000000007735baf2/31/l?subset_id=1&amp;fvd=n4&amp;v=3" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css?v=20261124-editorial">
 <link rel="stylesheet" href="more-from-muzej.css?v=20261124-editorial">
 <link rel="stylesheet" href="journal-layout.css">
@@ -34,8 +35,11 @@
   body { --page-x: clamp(20px, 5.2vw, 72px); margin: 0; }
   a { color: inherit; text-underline-offset: .18em; }
   .journal-kicker { font: 400 11px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
-  .dodole-page .journal-hero figcaption { margin-top: 12px; }
-  .dodole-page .article-shell { max-width: 42rem; margin-inline: auto; }
+  .dodole-page { font-family: var(--muzej-body-family); text-align: left; }
+  .dodole-body > .article-body-copy { grid-column: 2; }
+  @media (max-width: 760px) {
+    .dodole-body > .article-body-copy { grid-column: 1; }
+  }
   .dodole-recording { margin: 32px 0 48px; }
   .dodole-recording iframe { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; }
   .dodole-recording figcaption { margin-top: 10px; }
@@ -64,14 +68,14 @@
     </div>
     <div class="muzej-intro-media">
       <figure class="journal-hero muzej-intro-portrait">
-        <img src="./Assets/Dodole/rain2.png" alt="Black-and-white archival photograph of women and girls gathered around a Macedonian rain-making ritual" width="912" height="1163" fetchpriority="high" decoding="async">
-        <figcaption>Dodole ritual, identified by the YouTube uploader as Prilep, 1910s. Photographer and original collection unconfirmed. This photograph is separate from the audio presented here.</figcaption>
+        <img src="./Assets/Dodole/rain-portrait.webp" alt="Black-and-white archival photograph of women and girls gathered around a Macedonian rain-making ritual" width="870" height="1160" fetchpriority="high" decoding="async">
       </figure>
       <p class="journal-deck muzej-intro-deck">A Macedonian rainmaking custom and the songs girls sang from door to door.</p>
     </div>
   </header>
   <article class="article-shell article-longform">
-    <div class="article-body-copy body-block">
+    <div class="content-row dodole-body">
+      <div class="article-body-copy body-block">
 <p>At each house in a Dodole procession, a girl dressed in greenery and her companions sang for rain. The women who received them poured water over the girls while they sang. Ethnologist Mirjana Mirchevska records this form of the custom in Gorna Reka, in northwestern Macedonia. Accounts also use Dodole for the girl in greenery. At the doorway, the singers asked for rain as the people of the house acted it out.</p>
 <h2 class="chapter-heading">Water at the doorway</h2>
 <p>The household also gave the girls food. After the rounds, they put the gifts together and shared a meal. In Gorna Reka, the girls went out in dry weather. In nearby Mavrovo, a feast day set the date. By the time Mirchevska collected the Gorna Reka accounts, local people still remembered the rounds, although the custom had fallen out of use.</p>
@@ -102,7 +106,9 @@
 <p>Audio presented through <a href="https://www.youtube.com/watch?v=uw6UeXdH7Lw" target="_blank" rel="noopener noreferrer">Muzej’s YouTube channel</a>. A <a href="https://www.youtube.com/watch?v=ztA2vuByEiA" target="_blank" rel="noopener noreferrer">separate upload</a>, published September 10, 2021, attributes the recording to Bernard Lortat-Jacob and dates it to 1987. That description does not name the performers.</p>
 <p>The <a href="https://www.mnhn.fr/system/files/2023-07/siestes-sonores-paysages-musicaux-2023.pdf" target="_blank" rel="noopener noreferrer">Muséum national d’Histoire naturelle’s listening guide</a> instead credits an Istibanja Dodole recording to Bernard Lortat-Jacob and Jacques Bouët, 1990, issued on <em>Les voix du monde</em> (1996), disc III, track 15. The <a href="https://archives.crem-cnrs.fr/archives/items/CNRSMH_E_1996_013_001_003_015/" target="_blank" rel="noopener noreferrer">CNRS–Musée de l’Homme item record</a> dates its recording to 1990 and documents the vocal arrangement described above. Its relationship to the embedded upload has not been established. </p>
 <p>Ritual context: Mirjana Mirchevska, <a href="https://etno.pmf.ukim.mk/index.php/eaz/article/download/248/223/" target="_blank" rel="noopener noreferrer"><em>The Villages in the Ethnographic Region of Gorna Reka as Religious-Ritual Communities</em></a>.</p>
+<p>Hero photograph: Dodole ritual, identified by the YouTube uploader as Prilep, 1910s. Photographer and original collection unconfirmed. This photograph is separate from the audio presented here.</p>
 </details>
+      </div>
     </div>
   </article>
   <section class="more-from-muzej" data-more-from-muzej="traditions" aria-labelledby="more-from-muzej-title"></section>
