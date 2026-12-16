@@ -1228,6 +1228,12 @@ dialog::backdrop{background:#fff}.viewer-bar{display:flex;justify-content:space-
   justify-content: flex-start;
 }
 .veles-feature .veles-history-plates { align-self: start; }
+@media screen and (min-width: 641px) {
+  .veles-feature .veles-history-plates {
+    position: sticky;
+    top: calc(var(--nav-h) + 22px);
+  }
+}
 .veles-feature .veles-history-figure { aspect-ratio: auto; }
 @media (min-width: 761px) {
   .veles-feature .feature-title span { display: block; }
