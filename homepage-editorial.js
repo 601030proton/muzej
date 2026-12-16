@@ -2,7 +2,7 @@
 
  const guides = {
   prespa: {
-   href: './prespa.html',
+   href: './prespa',
    title: 'Prespa in Summer',
    poster: './Assets/Prespa/prespa-village-poster.webp',
    video: './Assets/Prespa/prespa-village-soft-loop.mp4',
@@ -10,7 +10,7 @@
    deck: 'Villages, lakeside tables, and a weekend beside the water.'
   },
   krusevo: {
-   href: './krusevo.html',
+   href: './krusevo',
    title: 'Kruševo in Winter',
    poster: './Assets/Krusevo/krusevo-drone-poster.webp',
    video: './Assets/Krusevo/krusevo-drone-homepage.mp4',
@@ -18,7 +18,7 @@
    deck: 'Skiing and sledding at Stanič, with lunch and galleries back in town.'
   },
   skopje: {
-   href: './skopje-at-night.html',
+   href: './skopje-at-night',
    title: 'Skopje at Night',
    poster: './Assets/Skopje%20at%20Night/skopje-night-forward-poster.webp',
    video: './Assets/Skopje%20at%20Night/skopje-night-forward-loop.mp4',
@@ -148,6 +148,8 @@
       ].join(' ')),
     })),
   }));
+  const archiveCount = archiveGroups.reduce((count, group) => count + group.entries.length, 0);
+  archive.querySelector('.archive-count').textContent = archiveCount + ' stories';
   const archiveStatus = document.querySelector('#archive-status');
   document.querySelector('#archive-search').addEventListener('input', (event) => {
     const query = normalizeArchiveText(event.target.value.trim());

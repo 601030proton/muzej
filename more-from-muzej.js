@@ -1,11 +1,11 @@
 (function () {
   var articles = [
-    {"slug":"borka-avramova","href":"borka-avramova.html","title":"Borka Avramova: Modernist Concepts","kicker":"Art | Focus","dek":"In 1954, Borka Avramova presented Macedonia’s first solo sculpture exhibition, showing eleven works in Skopje.","image":"./Assets/In%20Focus/borka-avramova/lepa-perovic.webp","alt":"A sculpted head on a plinth, silhouetted against a window."},
-    {"slug":"gordana-vrencoska","href":"gordana-vrencoska.html","title":"Gordana Vrencoska: Visual Cultural Heritage","kicker":"Art | Focus","dek":"A wedding flag, childhood drawings, and the objects Vrencoska brings out of her own archive.","image":"./Assets/In%20Focus/gordana-vrencoska/neverending-story.webp","alt":"Angular fabric forms arranged in a row on a pale wall."},
-    {"slug":"monika-moteska","href":"monika-moteska.html","title":"Monika Moteska: Embroidery in Stone","kicker":"Art | Focus","dek":"Marble, enlarged needles, and the landscape of Prilep in Monika Moteska’s installations.","image":"./Assets/In%20Focus/monika-moteska/embroidery-in-stone.webp","alt":"Marble pieces and enlarged metal needles lit on a dark floor."},
+    {"slug":"borka-avramova","href":"./borka-avramova","title":"Borka Avramova: Modernist Concepts","kicker":"Art | Focus","dek":"In 1954, Borka Avramova presented Macedonia’s first solo sculpture exhibition, showing eleven works in Skopje.","image":"./Assets/In%20Focus/borka-avramova/lepa-perovic.webp","alt":"A sculpted head on a plinth, silhouetted against a window."},
+    {"slug":"gordana-vrencoska","href":"./gordana-vrencoska","title":"Gordana Vrencoska: Visual Cultural Heritage","kicker":"Art | Focus","dek":"A wedding flag, childhood drawings, and the objects Vrencoska brings out of her own archive.","image":"./Assets/In%20Focus/gordana-vrencoska/neverending-story.webp","alt":"Angular fabric forms arranged in a row on a pale wall."},
+    {"slug":"monika-moteska","href":"./monika-moteska","title":"Monika Moteska: Embroidery in Stone","kicker":"Art | Focus","dek":"Marble, enlarged needles, and the landscape of Prilep in Monika Moteska’s installations.","image":"./Assets/In%20Focus/monika-moteska/embroidery-in-stone.webp","alt":"Marble pieces and enlarged metal needles lit on a dark floor."},
     {
       slug: "velimir-zernovski",
-      href: "velimir-zernovski.html",
+      href: "./velimir-zernovski",
       title: "Velimir Zernovski at the Venice Biennale",
       kicker: "Art | Focus",
       dek: "The Macedonian artist presented Pietà in the Emergency Blankets at the 2026 Biennale.",
@@ -15,7 +15,7 @@
     },
     {
       slug: "vodici-in-bituse",
-      href: "vodici-in-bituse.html",
+      href: "./vodici-in-bituse",
       title: "Vodici in Bituše",
       kicker: "Traditions",
       dek: "Bread, song, and a year of responsibility in a mountain village.",
@@ -25,7 +25,7 @@
     },
     {
       slug: "rusalii",
-      href: "rusalii.html",
+      href: "./rusalii",
       title: "Rusalii",
       kicker: "Traditions",
       dek: "The sword dancers of Sekirnik.",
@@ -35,7 +35,7 @@
     },
     {
       slug: "lazarki",
-      href: "lazarki.html",
+      href: "./lazarki",
       title: "Lazarki",
       kicker: "Traditions",
       dek: "Girls carry spring blessings from house to house through song.",
@@ -45,7 +45,7 @@
     },
     {
       slug: "radio-free-macedonia",
-      href: "radio-free-macedonia.html",
+      href: "./radio-free-macedonia",
       title: "Radio Free Macedonia",
       kicker: "Music | Diaspora",
       dek: "Inside Macedonian community radio in Adelaide, Australia.",
@@ -55,7 +55,7 @@
     },
     {
       slug: "swallows",
-      href: "swallows.html",
+      href: "./swallows",
       title: "Swallows (Ластовици)",
       kicker: "Poetry",
       dek: "Blaže Koneski, translated by Kristian Josifoski.",
@@ -65,7 +65,7 @@
     },
     {
       slug: "robert-gligorov",
-      href: "robert-gligorov.html",
+      href: "./robert-gligorov",
       title: "Robert Gligorov: Between the Dream and Reality",
       kicker: "Interview | Art",
       dek: "A conversation with the Macedonian artist in Milan.",
@@ -75,7 +75,7 @@
     },
     {
       slug: "venus-of-skupi",
-      href: "venus-of-skupi.html",
+      href: "./venus-of-skupi",
       title: "The Venus of Skupi",
       kicker: "Art | Antiquity",
       dek: "A monumental Roman Venus from Skupi and the classical sculptural tradition that shaped her.",
@@ -85,7 +85,7 @@
     },
     {
       slug: "dodole",
-      href: "dodole.html",
+      href: "./dodole",
       title: "Dodole",
       kicker: "Traditions",
       dek: "A rain-making custom of song, water, greenery, and shared hopes for the harvest.",
@@ -95,7 +95,7 @@
     },
     {
       slug: "tobacco-pickers",
-      href: "tobacco-pickers.html",
+      href: "./tobacco-pickers",
       title: "Tobacco Pickers (Тутуноберачите)",
       kicker: "Poetry",
       dek: "Kočo Racin’s poem on the work of picking, threading, and weighing tobacco.",
@@ -105,7 +105,7 @@
     },
     {
       slug: "peppers",
-      href: "peppers.html",
+      href: "./peppers",
       title: "Peppers (Пиперки)",
       kicker: "Poetry",
       dek: "Blaže Koneski’s depiction of Prilep’s markets and winter food preparations, translated by Kristian Josifoski.",
@@ -115,7 +115,7 @@
     },
     {
       slug: "five-books-with-macedonian-state",
-      href: "five-books-with-macedonian-state.html",
+      href: "./five-books-with-macedonian-state",
       title: "Start Here: Five Books with Macedonian State",
       kicker: "Books | History",
       dek: "A collaboration with Macedonian State on five books that open different doors into Macedonian history, identity, and independence.",
@@ -125,7 +125,7 @@
     },
     {
       slug: "marko-micov",
-      href: "marko-micov.html",
+      href: "./marko-micov",
       title: "Marko Micov on Ballet",
       kicker: "Interview | Ballet",
       dek: "The Macedonian dancer discusses his training in Skopje and his career at Milwaukee Ballet.",
@@ -135,7 +135,7 @@
     },
     {
       slug: "borko-lazeski",
-      href: "borko-lazeski.html",
+      href: "./borko-lazeski",
       title: "Borko Lazeski: Painting in Public",
       kicker: "Art | Painting",
       dek: "A railway-station fresco, a second life in Prilep, and stained glass at Makedonium.",
@@ -145,7 +145,7 @@
     },
     {
       slug: "martinoski",
-      href: "martinoski.html",
+      href: "./martinoski",
       title: "Nikola Martinoski in Paris",
       kicker: "Art | Painting",
       dek: "Kiril Penušliski on the painter’s year in Paris and the Okean café frescoes.",
@@ -155,7 +155,7 @@
     },
     {
       slug: "macedonian-renaissance",
-      href: "macedonian-renaissance.html",
+      href: "./macedonian-renaissance",
       title: "Figures of Devotion",
       kicker: "Art | History",
       dek: "Four works of Macedonian sacred art reveal how painters shaped grief, movement, and devotion.",
@@ -165,7 +165,7 @@
     },
     {
       slug: "vangel-naumovski",
-      href: "vangel-naumovski.html",
+      href: "./vangel-naumovski",
       title: "Vangel Naumovski: The Lake and the Cosmos",
       kicker: "Art | Painting",
       dek: "Maja Chankulovska-Mihajlovska on the world of Naumovski’s paintings.",
@@ -175,7 +175,7 @@
     },
     {
       slug: "before-the-dawn",
-      href: "before-the-dawn.html",
+      href: "./before-the-dawn",
       title: "Eurovision 1998: Vlado Janevski",
       kicker: "Music | Eurovision",
       dek: "Vlado Janevski gave Macedonia its first Eurovision entry, and its first taste of being seen.",
@@ -185,7 +185,7 @@
     },
     {
       slug: "wearing-the-nation",
-      href: "wearing-the-nation.html",
+      href: "./wearing-the-nation",
       title: "Macedonia’s Early National Team Shirts",
       kicker: "Sport | Design",
       dek: "Selected national team shirts, 1994–2010.",
@@ -195,7 +195,7 @@
     },
     {
       slug: "skopje-tange",
-      href: "skopje-tange.html",
+      href: "./skopje-tange",
       title: "Tokyo on the Vardar",
       kicker: "Architecture | Urbanism",
       dek: "How Japanese urban theory found form in Macedonia.",
@@ -205,7 +205,7 @@
     },
     {
       slug: "how-to-taste-vranec",
-      href: "how-to-taste-vranec.html",
+      href: "./how-to-taste-vranec",
       title: "Vranec",
       kicker: "Wine | Culture",
       dek: "The vineyards and cellar decisions behind Macedonia’s best-known red.",
@@ -215,7 +215,7 @@
     },
     {
       slug: "prespa",
-      href: "prespa.html",
+      href: "./prespa",
       title: "Prespa",
       kicker: "Travel | Weekend Guide",
       dek: "A lake region of villages, mountain roads, beaches, wetlands, and quiet continuity.",
@@ -225,7 +225,7 @@
     },
     {
       slug: "tattoo",
-      href: "tattoo.html",
+      href: "./tattoo",
       title: "On a Film That Shaped the Macedonian Psyche",
       kicker: "CineMacedonia",
       dek: "CineMacedonia revisits Tattoo (1991)—the film that validated a young nation's hope for change.",
@@ -235,7 +235,7 @@
     },
     {
       slug: "lake-ohrid-architecture-memory",
-      href: "lake-ohrid-architecture-memory.html",
+      href: "./lake-ohrid-architecture-memory",
       title: "The Ohrid House and the Logic of Place",
       kicker: "Architecture | Urbanism",
       dek: "How one Macedonian vernacular tradition turned hillside, lake, climate, and craft into architecture.",
@@ -245,7 +245,7 @@
     },
     {
       slug: "longing-for-south",
-      href: "longing-for-south.html",
+      href: "./longing-for-south",
       title: "Konstantin Miladinov's Longing for the South",
       kicker: "Poetry",
       dek: "Written during Miladinov’s stay in Russia, the poem names Ohrid and Struga as places of return.",
@@ -257,7 +257,7 @@
 
   var skopjeNightRelated = [
     {
-      href: "experimental-music.html",
+      href: "./experimental-music",
       title: "Experimental Music in Macedonia",
       kicker: "Music | Macedonia",
       dek: "Independent radio, record labels, and ten recordings from the mid-2020s.",
@@ -265,7 +265,7 @@
       alt: "Chlen 16’s bassist performing in front of a crowd."
     },
     {
-      href: "galika.html",
+      href: "./galika",
       title: "Galika",
       kicker: "Music | Galičnik",
       dek: "House music from dusk to dawn at a horse ranch in Galičnik.",
@@ -273,7 +273,7 @@
       alt: "A crowd dancing beside the DJ booth under red light."
     },
     {
-      href: "skopje-brutalism.html",
+      href: "./skopje-brutalism",
       title: "Concrete Skopje",
       kicker: "Architecture | Skopje",
       dek: "Six modernist buildings in Skopje.",

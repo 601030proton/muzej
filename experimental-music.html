@@ -12,6 +12,7 @@
   <meta property="og:url" content="https://muzej.co/experimental-music">
   <meta property="og:type" content="article">
   <link rel="icon" href="./Assets/Muzej%20Logo/MuzejNewWord.png" type="image/png">
+  <link rel="preload" href="https://use.typekit.net/af/73d2e3/00000000000000007735baf2/31/l?subset_id=1&amp;fvd=n4&amp;v=3" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="fonts.css?v=20261124-editorial">
   <link rel="stylesheet" href="journal-layout.css">
   <link rel="stylesheet" href="article-system.css?v=20261101-consistency-3">
@@ -50,7 +51,8 @@
     .listening-record { margin: 38px 0 0; padding-top: 22px; border-top: 1px solid #dedbd7; }
     .listening-record :is(h2,h3) { margin: 0 0 6px; font-size: clamp(21px, 2vw, 29px); line-height: 1.12; }
     .listening-record :is(h2,h3) span { font: 400 11px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif; white-space: nowrap; }
-    .listening-record p { margin: 0 0 .8em; }
+    .listening-record p { margin: 0 0 .8em; font: inherit; }
+    .record-title cite:lang(mk), .listening-record i:lang(mk) { font-family: Georgia, serif; }
     .listening-record .record-title { margin-bottom: .6em; }
     .bandcamp-player { display: block; width: 100%; height: 120px; border: 0; }
     .record-link { display: inline-block; margin-top: 6px; font: 400 11px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif; }
@@ -71,13 +73,13 @@
 <body class="journal-layout">
   <header class="site-header">
     <div class="shell header-frame">
-      <a class="brand-mark" href="index.html" aria-label="Muzej home">
+      <a class="brand-mark" href="./" aria-label="Muzej home">
         <img class="brand-mark-image" src="./Assets/Muzej%20Logo/MuzejNewWord.png" alt="">
       </a>
       <div class="muzej-menu-tools">
         <details class="muzej-menu">
           <summary class="muzej-menu-trigger" aria-label="Navigation menu" aria-controls="muzej-menu-panel"><span class="muzej-menu-icon" aria-hidden="true"><i></i><i></i><i></i></span></summary>
-          <nav aria-label="Main navigation" id="muzej-menu-panel" class="muzej-menu-panel"><a href="./#selected-stories">Selected Stories</a><a href="./#focus">Art &amp; People</a><a href="./#now-playing">Cinema</a><a href="./#traditions">Traditions</a><a href="./#weekend">Weekend Guide</a><a href="./#discovery">Discovery</a><a href="./#archive">Archive</a><a href="./shop.html">Shop</a><a href="./about.html">About Muzej</a></nav>
+          <nav aria-label="Main navigation" id="muzej-menu-panel" class="muzej-menu-panel"><a href="./#selected-stories">Selected Stories</a><a href="./#focus">Art &amp; People</a><a href="./#now-playing">Cinema</a><a href="./#traditions">Traditions</a><a href="./#weekend">Weekend Guide</a><a href="./#discovery">Discovery</a><a href="./#archive">Archive</a><a href="./shop">Shop</a><a href="./about">About Muzej</a></nav>
         </details>
       </div>
     </div>
@@ -127,9 +129,9 @@
           <p>Kanal 103 began broadcasting in Skopje in 1991 as an experimental youth station within Macedonian Radio. It moved its broadcasts online after losing its FM frequency in 2019. On its thirtieth anniversary in 2021, the station suspended its online stream for 24 hours to protest the loss of the frequency.</p>
           <section class="listening-record">
             <h3>Fydhws <span>· Stotrojka</span></h3>
-            <p class="record-title"><cite>oд почеток?</cite></p>
+            <p class="record-title"><cite lang="mk">од почеток?</cite></p>
             <p>Fydhws is the solo project of Kristijan Petreski. Released by Stotrojka in May 2026, <i lang="mk">од почеток?</i> is the soundtrack to his short film of the same name, which he assembled from footage shot in Prague.</p>
-            <iframe class="bandcamp-player" src="https://bandcamp.com/EmbeddedPlayer/album=2185863828/size=large/bgcol=ffffff/linkcol=222222/tracklist=false/artwork=small/transparent=true/" loading="lazy" title="oд почеток? by Fydhws on Bandcamp" width="480" height="120"></iframe>
+            <iframe class="bandcamp-player" src="https://bandcamp.com/EmbeddedPlayer/album=2185863828/size=large/bgcol=ffffff/linkcol=222222/tracklist=false/artwork=small/transparent=true/" loading="lazy" title="од почеток? by Fydhws on Bandcamp" width="480" height="120"></iframe>
             <a class="record-link" href="https://stotrojka.bandcamp.com/album/o">Open on Bandcamp</a>
           </section>
           <section class="listening-record">
@@ -170,7 +172,7 @@
           </section>
           <section class="listening-record">
             <h3>Alembic <span>· Self-released</span></h3>
-            <p class="record-title"><cite>Без никого да удриш</cite></p>
+            <p class="record-title"><cite lang="mk">Без никого да удриш</cite></p>
             <p>Alembic released its second studio album on February 1, 2026. Iva Damjanovski and Viktor Tanaskovski wrote the music, with Filip Efinski co-writing three tracks. Damjanovski is credited with vocals, synthesizer, and theremin, and Dragan Teodosiev with drums.</p>
             <iframe class="bandcamp-player" src="https://bandcamp.com/EmbeddedPlayer/album=3667852503/size=large/bgcol=ffffff/linkcol=222222/tracklist=false/artwork=small/transparent=true/" loading="lazy" title="Без никого да удриш by Alembic on Bandcamp" width="480" height="120"></iframe>
             <a class="record-link" href="https://alembic1.bandcamp.com/album/-">Open on Bandcamp</a>
@@ -218,12 +220,12 @@
   <footer class="site-footer muzej-footer">
     <div class="footer-inner">
       <div class="footer-brand">
-        <a class="footer-brand-mark" href="index.html" aria-label="Muzej home"><img class="footer-brand-mark-image" src="./Assets/Muzej%20Logo/MuzejNewWord.png" alt=""></a>
+        <a class="footer-brand-mark" href="./" aria-label="Muzej home"><img class="footer-brand-mark-image" src="./Assets/Muzej%20Logo/MuzejNewWord.png" alt=""></a>
         <p class="footer-statement">An editorial archive of Macedonian art, style, tradition, and culture.</p>
       </div>
       <nav class="footer-links" aria-label="Footer navigation">
-        <a href="about.html">About Muzej</a>
-        <a href="mailto:muzej.mk@proton.me">Contact</a>
+        <a href="./about">About Muzej</a>
+        <a href="mailto:hello@muzej.co">Contact</a>
         <a href="https://www.instagram.com/_muzej/" aria-label="Open Muzej on Instagram">Instagram</a>
       </nav>
     </div>
