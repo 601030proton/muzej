@@ -375,7 +375,8 @@ main .focus .home-story-headline {
 .home-shop-product img { width: 100%; height: auto; }
 .home-shop-caption {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
+  text-align: center;
   gap: 12px;
   align-items: baseline;
   margin-top: 12px;
@@ -394,10 +395,14 @@ main .focus .home-story-headline {
 
 .spomenik-stories {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: var(--gap);
   max-width: 1080px;
   margin-inline: auto;
+}
+
+@media (min-width: 701px) and (max-width: 1000px) {
+  .spomenik-stories { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 .spomenik-stories .story-media { aspect-ratio: 3 / 4; }
