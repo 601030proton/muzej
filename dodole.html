@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Dodole: Macedonia’s rain-making custom, its village processions, songs and shared hopes for the harvest.">
-<meta property="og:title" content="Dodole | МУЗЕЈ">
+<meta property="og:title" content="Dodole | Muzej">
 <meta property="og:description" content="A Macedonian rain-making custom of village processions, song, water and greenery.">
-<meta property="og:image" content="https://i.ytimg.com/vi/uw6UeXdH7Lw/hqdefault.jpg">
+<meta property="og:image" content="https://muzej.co/Assets/Dodole/rain2.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Dodole | МУЗЕЈ">
+<meta name="twitter:title" content="Dodole | Muzej">
 <meta name="twitter:description" content="A Macedonian rain-making custom of village processions, song, water and greenery.">
-<meta name="twitter:image" content="https://i.ytimg.com/vi/uw6UeXdH7Lw/maxresdefault.jpg">
+<meta name="twitter:image" content="https://muzej.co/Assets/Dodole/rain2.png">
 <title>Dodole | Muzej</title>
 <link rel="canonical" href="https://muzej.co/dodole">
 <link rel="icon" type="image/png" href="./Assets/Muzej%20Logo/MuzejNewWord.png">
@@ -20,690 +20,93 @@
 
 <link rel="stylesheet" href="fonts.css?v=20261124-editorial">
 <link rel="stylesheet" href="more-from-muzej.css?v=20261124-editorial">
-<style>
-:root {
-  --background: #ffffff;
-  --foreground: #171513;
-  --white: #ffffff;
-  --ink: #171513;
-  --ink-soft: rgba(23, 21, 19, 0.64);
-  --muted: #776f66;
-  --rule: rgba(23, 21, 19, 0.12);
-  --earth: #8f3f2c;
-  --rain: #5f7f86;
-  --field: #d9c57f;
-  --page-x: clamp(18px, 5.2vw, 72px);
-  --nav-h: clamp(88px, 10vw, 128px);
-  --content-max: 1520px;
-  --font-display: "plantin", Georgia, serif;
-  --font-wordmark: var(--font-display);
-  --headline-serif: var(--font-display);
-  --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --article-serif: "adobe-jenson-pro", Georgia, serif;
-}
-
-*, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  background: var(--background);
-  color: var(--ink);
-  font-family: var(--article-serif);
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-}
-img { display: block; max-width: 100%; }
-a { color: inherit; }
-
-.shell {
-  width: min(100%, var(--content-max));
-  margin: 0 auto;
-  padding-left: var(--page-x);
-  padding-right: var(--page-x);
-}
-
-.site-header {
-  position: sticky;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 100;
-  background: transparent;
-  pointer-events: none;
-}
-.header-frame {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  align-items: center;
-  gap: 1.5rem 2rem;
-  padding-top: 28px;
-  padding-bottom: 24px;
-}
-.site-header .header-frame,
-.site-header .brand-mark,
-.site-header .header-tools {
-  pointer-events: auto;
-}
-.brand-mark {
-  display: inline-flex;
-  align-items: center;
-  font-family: var(--font-wordmark);
-  font-size: clamp(2.4rem, 1.9rem + 1.43vw, 3.76rem);
-  line-height: 0.92;
-  letter-spacing: 0;
-  font-weight: 400;
-  font-optical-sizing: auto;
-  white-space: nowrap;
-  text-decoration: none;
-  transform: translate3d(0, 0, 0);
-  transition: transform 620ms cubic-bezier(0.22, 1, 0.36, 1);
-  will-change: transform;
-}
-
-.site-header .brand-mark {
-  position: relative;
-  width: 160px;
-  height: 32px;
-  overflow: hidden;
-  flex: 0 0 auto;
-}
-
-.site-header .brand-mark-image {
-  position: absolute;
-  width: 198.68px;
-  max-width: none;
-  height: auto;
-  left: -19.53px;
-  top: -107.88px;
-  display: block;
-}
-
-body.muzej-logo-hidden .brand-mark {
-  transform: translate3d(0, calc(-100% - 42px), 0);
-}
-.header-tools {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  position: relative;
-}
-.utility-link,
-.utility-menu-item {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 2rem;
-  border: 0;
-  background: transparent;
-  padding: 0;
-  font-family: var(--sans);
-  font-size: 0.72rem;
-  line-height: 1.2;
-  letter-spacing: 0;
-  color: rgba(23, 21, 19, 0.58);
-  text-decoration: none;
-  transition: color 180ms ease, background 180ms ease;
-}
-.utility-link:hover,
-.utility-menu-item:hover {
-  color: var(--foreground);
-}
-.utility-menu { position: relative; }
-.utility-menu summary { list-style: none; }
-.utility-menu summary::-webkit-details-marker { display: none; }
-.utility-trigger {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0.2rem 0;
-  border: 0;
-  background: transparent;
-  color: var(--foreground);
-  cursor: pointer;
-  transition: opacity 180ms ease;
-}
-.utility-trigger:hover { opacity: 0.72; }
-.utility-trigger:focus-visible {
-  outline: 2px solid rgba(95, 127, 134, 0.5);
-  outline-offset: 3px;
-}
-.utility-icon {
-  display: grid;
-  gap: 0.26rem;
-}
-.utility-icon-line {
-  display: block;
-  width: 1.45rem;
-  height: 1px;
-  background: currentColor;
-  opacity: 0.88;
-}
-.utility-panel {
-  position: absolute;
-  top: calc(100% + 0.55rem);
-  right: 0;
-  z-index: 10;
-  display: grid;
-  min-width: 10rem;
-  padding: 0.45rem 0;
-  border: 1px solid rgba(23, 21, 19, 0.12);
-  background: #ffffff;
-  box-shadow: 0 10px 30px rgba(23, 21, 19, 0.08);
-}
-.utility-panel-group {
-  display: grid;
-  gap: 0;
-}
-.utility-panel-utility {
-  margin-top: 0.25rem;
-  padding-top: 0.35rem;
-  border-top: 1px solid rgba(23, 21, 19, 0.1);
-}
-.utility-panel .utility-link,
-.utility-panel .utility-menu-item {
-  justify-content: flex-start;
-  min-height: 0;
-  width: 100%;
-  padding: 0.6rem 0.9rem;
-  text-align: left;
-  background: transparent;
-}
-.utility-panel .utility-link:hover,
-.utility-panel .utility-menu-item:hover {
-  background: rgba(23, 21, 19, 0.035);
-}
-
-main {
-  padding-top: clamp(4px, 1.2vw, 18px);
-}
-.watch-hero {
-  display: grid;
-  min-height: clamp(680px, calc(100svh - var(--nav-h)), 900px);
-  padding: clamp(48px, 8svh, 96px) var(--page-x) clamp(78px, 9vw, 132px);
-  align-items: start;
-}
-.watch-hero-inner {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: clamp(220px, 30svh, 360px);
-  width: 100%;
-  max-width: 1120px;
-  margin: 0 auto;
-  justify-items: center;
-  align-items: start;
-}
-.video-frame {
-  position: relative;
-  overflow: hidden;
-  min-width: 0;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  background:
-    linear-gradient(135deg, rgba(95, 127, 134, 0.18), rgba(143, 63, 44, 0.16)),
-    #10100f;
-  box-shadow: 0 22px 70px rgba(23, 21, 19, 0.16);
-}
-.video-poster {
-  position: absolute;
-  inset: 0;
-  display: block;
-  color: inherit;
-  text-decoration: none;
-}
-.video-poster img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  filter: contrast(1.02) saturate(0.96);
-  transition: transform 260ms ease, filter 260ms ease;
-}
-.video-poster::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(16, 16, 15, 0.06), rgba(16, 16, 15, 0.24));
-  pointer-events: none;
-}
-.video-poster:hover img,
-.video-poster:focus-visible img {
-  transform: scale(1.018);
-  filter: contrast(1.04) saturate(1);
-}
-.video-poster:focus-visible {
-  outline: 3px solid rgba(95, 127, 134, 0.72);
-  outline-offset: 4px;
-}
-.video-play {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  z-index: 1;
-  display: grid;
-  width: clamp(64px, 8vw, 92px);
-  aspect-ratio: 1;
-  place-items: center;
-  border-radius: 50%;
-  background: #ff0033;
-  box-shadow: 0 16px 36px rgba(16, 16, 15, 0.26);
-  transform: translate(-50%, -50%);
-}
-.video-play::before {
-  content: "";
-  display: block;
-  width: 0;
-  height: 0;
-  margin-left: 7%;
-  border-top: clamp(12px, 1.6vw, 18px) solid transparent;
-  border-bottom: clamp(12px, 1.6vw, 18px) solid transparent;
-  border-left: clamp(19px, 2.3vw, 29px) solid #ffffff;
-}
-.video-label {
-  position: absolute;
-  left: clamp(14px, 2vw, 24px);
-  bottom: clamp(14px, 2vw, 24px);
-  z-index: 1;
-  max-width: calc(100% - clamp(28px, 4vw, 48px));
-  padding: 0.72rem 0.88rem;
-  background: rgba(16, 16, 15, 0.72);
-  color: #ffffff;
-  font-family: var(--sans);
-  font-size: clamp(0.66rem, 0.55rem + 0.35vw, 0.82rem);
-  line-height: 1.25;
-  letter-spacing: 0;
-}
-.watch-copy {
-  display: flex;
-  min-width: 0;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-}
-.watch-kicker {
-  margin: 0 0 clamp(18px, 2.2vw, 28px);
-  font-family: var(--sans);
-  font-size: clamp(0.72rem, 0.64rem + 0.22vw, 0.86rem);
-  line-height: 1.35;
-  letter-spacing: 0;
-  color: rgba(23, 21, 19, 0.58);
-}
-.watch-title {
-  margin: 0;
-  font-family: var(--headline-serif);
-  font-size: clamp(4.1rem, 12vw, 10.5rem);
-  font-weight: 400;
-  line-height: 0.78;
-  letter-spacing: 0;
-  font-optical-sizing: auto;
-}
-.watch-detail {
-  display: grid;
-  gap: 0.38rem;
-  margin-top: clamp(22px, 3vw, 34px);
-}
-.watch-detail-kicker,
-.watch-detail-place {
-  margin: 0;
-  font-family: var(--sans);
-  line-height: 1.35;
-}
-.watch-detail-kicker {
-  font-size: clamp(0.7rem, 0.62rem + 0.2vw, 0.82rem);
-  letter-spacing: 0;
-  color: rgba(23, 21, 19, 0.58);
-}
-.watch-detail-place {
-  font-size: clamp(0.76rem, 0.68rem + 0.2vw, 0.9rem);
-  letter-spacing: 0;
-  color: var(--foreground);
-}
-.watch-source {
-  display: inline-flex;
-  margin-top: clamp(24px, 3vw, 36px);
-  border-bottom: 1px solid currentColor;
-  font-family: var(--sans);
-  font-size: 0.72rem;
-  line-height: 1.2;
-  letter-spacing: 0;
-  text-decoration: none;
-  color: var(--foreground);
-}
-.watch-article {
-  width: min(calc(100% - (var(--page-x) * 2)), 1160px);
-  margin: 0 auto;
-  padding: clamp(44px, 7vw, 94px) 0 clamp(34px, 5vw, 68px);
-  border-top: 1px solid var(--rule);
-}
-.watch-body {
-  display: grid;
-  grid-template-columns: minmax(260px, 0.92fr) minmax(0, 560px) minmax(80px, 0.32fr);
-  gap: clamp(24px, 5vw, 70px);
-  align-items: start;
-}
-.watch-body > * {
-  min-width: 0;
-}
-.watch-prose p {
-  margin: 0;
-  font-size: clamp(1.05rem, 0.95rem + 0.34vw, 1.24rem);
-  line-height: 1.78;
-}
-.watch-prose p + p {
-  margin-top: 1.55em;
-}
-.watch-rail-image {
-  margin: 0;
-  position: sticky;
-  top: calc(var(--nav-h) + 24px);
-}
-.watch-rail-image img {
-  width: 100%;
-  aspect-ratio: 4 / 5.1;
-  object-fit: cover;
-}
-
-.site-footer {
-  margin-top: 0;
-}
-.muzej-footer {
-  width: 100%;
-  padding: clamp(3.5rem, 7vw, 6rem) var(--page-x);
-  background: #000000;
-  color: #f7f2e9;
-}
-.footer-inner {
-  display: grid;
-  grid-template-columns: minmax(320px, 620px) minmax(180px, 260px);
-  gap: clamp(3rem, 7vw, 6rem);
-  justify-content: center;
-  align-items: start;
-  width: min(100%, 1160px);
-  margin: 0 auto;
-}
-.footer-wordmark {
-  display: inline-flex;
-  font-family: var(--font-wordmark);
-  font-size: clamp(3.1rem, 5vw, 5rem);
-  font-weight: 400;
-  line-height: 0.92;
-  letter-spacing: 0;
-  font-optical-sizing: auto;
-}
-.footer-statement {
-  max-width: 38.75rem;
-  margin: clamp(1.15rem, 1.8vw, 1.45rem) 0 0;
-  font-size: clamp(1rem, 1vw + 0.72rem, 1.15rem);
-  line-height: 1.5;
-  color: rgba(247, 242, 233, 0.86);
-}
-.muzej-footer .footer-links {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 1.25rem;
-  padding-top: 0.28rem;
-}
-.muzej-footer .footer-links a {
-  font-family: var(--sans);
-  font-size: 0.85rem;
-  line-height: 1.2;
-  letter-spacing: 0;
-  font-weight: 500;
-  color: inherit;
-  text-decoration: none;
-}
-.muzej-footer .footer-links a:hover {
-  text-decoration: underline;
-  text-underline-offset: 0.25em;
-}
-
-@media (max-width: 1080px) {
-  .watch-hero-inner {
-    gap: clamp(260px, 34svh, 420px);
-  }
-  .watch-copy {
-    min-height: auto;
-  }
-  .watch-title {
-    font-size: clamp(4rem, 13vw, 8rem);
-  }
-  .watch-body {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr);
-  }
-  .watch-prose {
-    max-width: 680px;
-  }
-  .watch-rail-image {
-    position: static;
-  }
-  .footer-inner {
-    grid-template-columns: 1fr;
-    gap: 2.4rem;
-  }
-}
-
-@media (max-width: 768px) {
-  .site-header { z-index: 2000; }
-  .header-frame {
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: center;
-    justify-items: stretch;
-    gap: 1rem;
-    padding-top: 20px;
-    padding-bottom: 18px;
-  }
-  .brand-mark {
-    justify-self: start;
-    min-width: 0;
-    font-size: clamp(2.16rem, 10.15vw, 2.87rem);
-  }
-  .header-tools {
-    justify-self: end;
-    justify-content: flex-end;
-    margin-left: auto;
-    position: relative;
-    z-index: 2002;
-  }
-  .utility-menu { position: static; }
-  .utility-trigger {
-    position: relative;
-    z-index: 2003;
-  }
-  .utility-panel {
-    position: fixed;
-    inset: 0;
-    z-index: 2001;
-    display: grid;
-    align-content: center;
-    width: 100vw;
-    max-width: none;
-    min-width: 0;
-    height: 100vh;
-    height: 100svh;
-    padding: clamp(76px, 18vh, 128px) var(--page-x) 48px;
-    border: 0;
-    background: rgba(255, 255, 255, 0.98);
-    box-shadow: none;
-    overflow-y: auto;
-  }
-  .utility-panel-group {
-    width: min(100%, 22rem);
-    margin: 0 auto;
-  }
-  .utility-panel-utility {
-    margin-top: 0.8rem;
-    padding-top: 0.85rem;
-  }
-  .utility-panel .utility-link,
-  .utility-panel .utility-menu-item {
-    justify-content: center;
-    min-height: 2.75rem;
-    padding: 0.72rem 0;
-    text-align: center;
-  }
-  .watch-hero {
-    min-height: auto;
-    padding-top: clamp(86px, 14svh, 120px);
-    padding-bottom: 72px;
-  }
-  .watch-hero-inner {
-    gap: clamp(380px, 54svh, 520px);
-  }
-  .watch-title {
-    font-size: clamp(3.6rem, 18vw, 5.4rem);
-    line-height: 0.82;
-  }
-  .watch-body {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .brand-mark {
-    transition: none;
-    will-change: auto;
-  }
-  body.muzej-logo-hidden .brand-mark {
-    transform: none;
-  }
-}
-
-
-@media (max-width: 768px) {
-  .site-header .brand-mark {
-    width: 124px;
-    height: 25px;
-  }
-
-  .site-header .brand-mark-image {
-    width: 153.97px;
-    left: -15.13px;
-    top: -83.62px;
-  }
-}
-</style>
-<script src="more-from-muzej.js?v=20261124-editorial" defer></script>
-<link rel="stylesheet" href="muzej-footer-logo.css?v=20261124-editorial">
-<style>
-.dodole-caption{font:400 11px/1.5 var(--sans);color:#000;margin-top:16px}
-.watch-rail-image img{height:auto;aspect-ratio:auto;object-fit:contain}
-.dodole-heading{font:400 26px/1.2 var(--serif);margin:40px 0 24px;color:#000}
-.watch-prose .dodole-translation{margin-top:10px;font-size:17px;line-height:1.6;color:#000}
-.watch-prose .dodole-translation+p{margin-top:32px}
-</style><style id="dodole-muzej-editorial">
-:root{--article-serif:"plantin",Georgia,serif;--headline-serif:"plantin",Georgia,serif;--serif:"plantin",Georgia,serif;--foreground:#000}
-body{font-family:var(--article-serif);color:#000;background:#fff}
-.watch-hero{min-height:0;padding:clamp(44px,6vw,88px) var(--page-x) clamp(64px,7vw,100px)}
-.watch-hero-inner{max-width:1160px;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(40px,6vw,88px);align-items:center}
-.watch-copy{align-items:flex-start;text-align:left;min-height:0;width:100%}
-.watch-title{font-family:var(--headline-serif);font-size:clamp(42px,5.2vw,82px);font-weight:400;line-height:1.02;letter-spacing:0;color:#000}
-.watch-kicker{font:400 11px/1.4 var(--sans);color:#000;margin-bottom:24px}
-.watch-detail{margin-top:28px;gap:8px}
-.watch-detail-kicker,.watch-detail-place,.watch-source{font:400 12px/1.5 var(--sans);color:#000}
-.watch-source{margin-top:24px}
-.video-frame{width:100%;max-width:none}
-.video-poster img{width:100%;height:100%;object-fit:contain}
-.watch-article{max-width:1160px;padding-top:clamp(48px,6vw,80px);padding-bottom:80px;border-top:0}
-.watch-body{grid-template-columns:minmax(220px,.75fr) minmax(0,650px);gap:clamp(40px,6vw,88px)}
-.watch-prose{max-width:650px}
-.watch-prose p{font:400 clamp(20px,1.65vw,23px)/1.5 var(--article-serif);color:#000}
-.watch-prose p+p{margin-top:24px}
-.dodole-heading{font:400 clamp(30px,3vw,42px)/1.08 var(--headline-serif);letter-spacing:0;color:#000;margin:48px 0 28px}
-.watch-prose .dodole-translation{font:400 18px/1.58 var(--article-serif);color:#000;margin-top:10px}
-.watch-prose .dodole-translation+p{margin-top:32px}
-.dodole-caption{font:400 12px/1.5 var(--sans);color:#000;margin:16px 0 0}
-.watch-rail-image{top:112px}
-.watch-rail-image img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
-@media(max-width:760px){
-.watch-hero{padding-top:36px;padding-bottom:56px}
-.watch-hero-inner{grid-template-columns:1fr;gap:36px}
-.watch-copy{align-items:flex-start;text-align:left}
-.watch-title{font-size:clamp(42px,9vw,60px)}
-.watch-body{grid-template-columns:1fr;gap:40px}
-.watch-rail-image{position:static;max-width:440px}
-.watch-prose p{font-size:19px;line-height:1.56}
-.watch-prose .dodole-translation{font-size:17px}
-.watch-article{padding-top:24px;padding-bottom:64px}
-.dodole-heading{font-size:32px}
-}
-</style><style id="dodole-opening-space">
-.watch-hero{padding-top:24px}
-.watch-hero-inner{align-items:start}
-.watch-copy{justify-content:flex-start;padding-top:12px}
-@media(max-width:760px){.watch-hero{padding-top:16px}.watch-copy{padding-top:0}}
-</style><style id="dodole-video-led">
-.watch-hero{padding-top:20px;padding-bottom:64px}
-.watch-hero-inner{display:flex;flex-direction:column;gap:40px;align-items:stretch;max-width:1160px}
-.video-frame{display:block;width:100%;aspect-ratio:16/9;background:#000;box-shadow:none}
-.video-frame iframe{display:block;width:100%;height:100%;border:0}
-.watch-copy{padding:0;align-items:flex-start;text-align:left}
-.watch-title{font-size:clamp(42px,5.2vw,82px);line-height:1.02}
-.watch-kicker{margin-bottom:20px}
-.watch-detail{margin-top:24px}
-.watch-source{margin-top:16px}
-@media(max-width:760px){.watch-hero{padding-top:12px;padding-bottom:48px}.watch-hero-inner{gap:28px}.watch-title{font-size:clamp(42px,9vw,60px)}}
-</style><link rel="stylesheet" href="article-system.css?v=20261101-consistency-3">
+<link rel="stylesheet" href="journal-layout.css">
+<link rel="stylesheet" href="article-system.css?v=20261101-consistency-3">
+<link rel="stylesheet" href="article-intro.css?v=20261215-portrait">
 <link rel="stylesheet" href="muzej-header.css?v=20261127-scroll-masthead">
+<link rel="stylesheet" href="muzej-footer-logo.css?v=20261124-editorial">
+<link rel="stylesheet" href="editorial-sources.css?v=20261129-sources">
 <script defer src="muzej-header.js?v=20261127-scroll-masthead"></script>
-<link rel="stylesheet" href="./photo-rails.css?v=20261129-rails">
-<link rel="stylesheet" href="./editorial-sources.css?v=20261129-sources">
+<script defer src="more-from-muzej.js?v=20261124-editorial"></script>
+<script defer src="editorial-sources.js?v=20261129-disclosure"></script>
+<style>
+  * { box-sizing: border-box; }
+  body { --page-x: clamp(20px, 5.2vw, 72px); margin: 0; }
+  a { color: inherit; text-underline-offset: .18em; }
+  .journal-kicker { font: 400 11px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+  .dodole-page .journal-hero figcaption { margin-top: 12px; }
+  .dodole-page .article-shell { max-width: 42rem; margin-inline: auto; }
+  .dodole-recording { margin: 32px 0 48px; }
+  .dodole-recording iframe { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; }
+  .dodole-recording figcaption { margin-top: 10px; }
+  .dodole-page .body-block > p.dodole-translation { margin-top: -.8em; font-style: italic; }
+</style>
 </head>
-<body>
+<body class="journal-layout dodole-page">
 <header class="site-header">
-  <div class="shell header-frame">
-    <a class="brand-mark" href="./" aria-label="Muzej home">
-      <img class="brand-mark-image" src="./Assets/Muzej%20Logo/MuzejNewWord.png" alt="" aria-hidden="true">
-    </a>
-
-    <div class="muzej-menu-tools"><details class="muzej-menu"><summary aria-label="Navigation menu" aria-controls="muzej-menu-panel" class="muzej-menu-trigger"><span aria-hidden="true" class="muzej-menu-icon"><i></i><i></i><i></i></span></summary><nav aria-label="Main navigation" id="muzej-menu-panel" class="muzej-menu-panel"><a href="./#selected-stories">Selected Stories</a><a href="./#focus">Art &amp; People</a><a href="./#now-playing">Cinema</a><a href="./#traditions">Traditions</a><a href="./#weekend">Weekend Guide</a><a href="./#discovery">Discovery</a><a href="./#archive">Archive</a><a href="./shop">Shop</a><a href="./about">About Muzej</a></nav></details></div>
-  </div>
-</header>
-
+    <div class="shell header-frame">
+      <a class="brand-mark" href="./" aria-label="Muzej home">
+        <img class="brand-mark-image" src="./Assets/Muzej%20Logo/MuzejNewWord.png" alt="">
+      </a>
+      <div class="muzej-menu-tools">
+        <details class="muzej-menu">
+          <summary class="muzej-menu-trigger" aria-label="Navigation menu" aria-controls="muzej-menu-panel"><span class="muzej-menu-icon" aria-hidden="true"><i></i><i></i><i></i></span></summary>
+          <nav aria-label="Main navigation" id="muzej-menu-panel" class="muzej-menu-panel"><a href="./#selected-stories">Selected Stories</a><a href="./#focus">Art &amp; People</a><a href="./#now-playing">Cinema</a><a href="./#traditions">Traditions</a><a href="./#weekend">Weekend Guide</a><a href="./#discovery">Discovery</a><a href="./#archive">Archive</a><a href="./shop">Shop</a><a href="./about">About Muzej</a></nav>
+        </details>
+      </div>
+    </div>
+  </header>
 <main>
-  <header class="watch-hero" aria-labelledby="watch-title"><div class="watch-hero-inner"><div class="watch-copy"><p class="watch-kicker">Traditions</p><h1 class="muzej-article-title watch-title" id="watch-title">Dodole</h1><p class="watch-recording">A Macedonian rainmaking custom and the songs girls sang from door to door.</p><a class="watch-source" href="https://www.youtube.com/watch?v=uw6UeXdH7Lw" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/uw6UeXdH7Lw?rel=0&amp;playsinline=1" title="Dodole — a Macedonian rain-making song" width="1280" height="720" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div></div></header>
-
-  <article class="watch-article">
-    <div class="watch-body">
-      <figure class="watch-rail-image">
-        <img src="./Assets/Dodole/rain2.png" alt="Black-and-white archival photograph of women and girls gathered around a Macedonian rain-making ritual" loading="lazy">
-      <figcaption class="dodole-caption">Dodole ritual, identified by the YouTube uploader as Prilep, 1910s. Photographer and original collection unconfirmed. This photograph is separate from the audio presented here.</figcaption></figure>
-
-      <div class="watch-prose">
-<div class="dodole-context">
+  <header class="journal-opening muzej-intro-opening">
+    <div class="journal-opening-copy muzej-intro-title">
+      <p class="journal-kicker">Traditions</p>
+      <h1 class="muzej-article-title">Dodole</h1>
+    </div>
+    <div class="muzej-intro-media">
+      <figure class="journal-hero muzej-intro-portrait">
+        <img src="./Assets/Dodole/rain2.png" alt="Black-and-white archival photograph of women and girls gathered around a Macedonian rain-making ritual" width="912" height="1163" fetchpriority="high" decoding="async">
+        <figcaption>Dodole ritual, identified by the YouTube uploader as Prilep, 1910s. Photographer and original collection unconfirmed. This photograph is separate from the audio presented here.</figcaption>
+      </figure>
+      <p class="journal-deck muzej-intro-deck">A Macedonian rainmaking custom and the songs girls sang from door to door.</p>
+    </div>
+  </header>
+  <article class="article-shell article-longform">
+    <div class="article-body-copy body-block">
 <p>At each house in a Dodole procession, a girl dressed in greenery and her companions sang for rain. The women who received them poured water over the girls while they sang. Ethnologist Mirjana Mirchevska records this form of the custom in Gorna Reka, in northwestern Macedonia. Accounts also use Dodole for the girl in greenery. At the doorway, the singers asked for rain as the people of the house acted it out.</p>
-<h2 class="dodole-heading">Water at the doorway</h2>
+<h2 class="chapter-heading">Water at the doorway</h2>
 <p>The household also gave the girls food. After the rounds, they put the gifts together and shared a meal. In Gorna Reka, the girls went out in dry weather. In nearby Mavrovo, a feast day set the date. By the time Mirchevska collected the Gorna Reka accounts, local people still remembered the rounds, although the custom had fallen out of use.</p>
-<h2 class="dodole-heading">Listening to Dodole</h2>
+<h2 class="chapter-heading">Listening to Dodole</h2>
 <p>In an archived 1990 recording from Istibanja, in eastern Macedonia, the pattern is clearest at the end of each couplet. One woman carries the tune over a sustained note held by two others, a technique known as drone singing. Then all three come together on the same pitch. The <a href="https://archives.crem-cnrs.fr/archives/items/CNRSMH_E_1996_013_001_003_015/" target="_blank" rel="noopener noreferrer">CNRS–Musée de l’Homme sound archive</a> associates the song with earlier processions of women and girls. The recording preserves a regional way of singing this kind of rain song, and Mirchevska’s fieldwork documents how the visits took place in Gorna Reka.</p>
 
 <p>In the version below, Dudule’s mother sits by the sea and prays. Her request starts with fine dew and moves from watered fields to a harvest, with the same plea for rain after each line. The upload’s date and performers are unverified. Its relationship to the documented Istibanja recording remains uncertain.</p>
-</div><h2 class="dodole-heading">Lyrics</h2>
-        <p>Дудулева мајка крај море седи<br>
+<figure class="dodole-recording">
+  <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/uw6UeXdH7Lw?rel=0&amp;playsinline=1" title="Dodole — a Macedonian rain-making song" width="1280" height="720" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=uw6UeXdH7Lw">Watch on YouTube</a></figcaption>
+</figure>
+<h2 class="chapter-heading">Lyrics</h2>
+        <p lang="mk">Дудулева мајка крај море седи<br>
         Вај, дудуле, дај Боже дожд</p><p class="dodole-translation" lang="en">Dudule’s mother sits by the sea.<br>O Dudule, God, grant us rain.</p>
 
-        <p>Крај море седи, Бога си моли<br>
+        <p lang="mk">Крај море седи, Бога си моли<br>
         Вај, дудуле, дај Боже дожд</p><p class="dodole-translation" lang="en">She sits by the sea and prays to God.<br>O Dudule, God, grant us rain.</p>
 
-        <p>Да си зароси таја ситна роса<br>
+        <p lang="mk">Да си зароси таја ситна роса<br>
         Вај, дудуле, дај Боже дожд</p><p class="dodole-translation" lang="en">Let that fine dew fall.<br>O Dudule, God, grant us rain.</p>
 
-        <p>Да си навади по полето<br>
+        <p lang="mk">Да си навади по полето<br>
         Вај, дудуле, дај Боже дожд</p><p class="dodole-translation" lang="en">Let it water the fields.<br>O Dudule, God, grant us rain.</p>
 
-        <p>Ај по полето бериќето<br>
+        <p lang="mk">Ај по полето бериќето<br>
         Вај, дудуле, дај Боже дожд</p><p class="dodole-translation" lang="en">Ah, let the fields yield a harvest.<br>O Dudule, God, grant us rain.</p>
 <details class="dodole-notes sources-section muzej-sources muzej-sources-disclosure"><summary>Sources</summary>
 <p>Audio presented through <a href="https://www.youtube.com/watch?v=uw6UeXdH7Lw" target="_blank" rel="noopener noreferrer">Muzej’s YouTube channel</a>. A <a href="https://www.youtube.com/watch?v=ztA2vuByEiA" target="_blank" rel="noopener noreferrer">separate upload</a>, published September 10, 2021, attributes the recording to Bernard Lortat-Jacob and dates it to 1987. That description does not name the performers.</p>
 <p>The <a href="https://www.mnhn.fr/system/files/2023-07/siestes-sonores-paysages-musicaux-2023.pdf" target="_blank" rel="noopener noreferrer">Muséum national d’Histoire naturelle’s listening guide</a> instead credits an Istibanja Dodole recording to Bernard Lortat-Jacob and Jacques Bouët, 1990, issued on <em>Les voix du monde</em> (1996), disc III, track 15. The <a href="https://archives.crem-cnrs.fr/archives/items/CNRSMH_E_1996_013_001_003_015/" target="_blank" rel="noopener noreferrer">CNRS–Musée de l’Homme item record</a> dates its recording to 1990 and documents the vocal arrangement described above. Its relationship to the embedded upload has not been established. </p>
 <p>Ritual context: Mirjana Mirchevska, <a href="https://etno.pmf.ukim.mk/index.php/eaz/article/download/248/223/" target="_blank" rel="noopener noreferrer"><em>The Villages in the Ethnographic Region of Gorna Reka as Religious-Ritual Communities</em></a>.</p>
 </details>
-      </div>
     </div>
   </article>
-
   <section class="more-from-muzej" data-more-from-muzej="traditions" aria-labelledby="more-from-muzej-title"></section>
 </main>
-
 <footer class="site-footer muzej-footer">
 <div class="footer-inner">
 <div class="footer-brand">
@@ -717,56 +120,5 @@ body{font-family:var(--article-serif);color:#000;background:#fff}
 </nav>
 </div>
 </footer>
-
-
-<script>
-  (function () {
-    var previousY = Math.max(window.scrollY || window.pageYOffset || 0, 0);
-    var ticking = false;
-    var revealZone = 24;
-    var motionThreshold = 4;
-    var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-
-    function updateMuzejLogoVisibility() {
-      var currentY = Math.max(window.scrollY || window.pageYOffset || 0, 0);
-      var delta = currentY - previousY;
-
-      if (reducedMotion.matches) {
-        document.body.classList.remove("muzej-logo-hidden");
-        ticking = false;
-        return;
-      }
-
-      if (currentY <= revealZone) {
-        document.body.classList.remove("muzej-logo-hidden");
-      } else if (delta > motionThreshold) {
-        document.body.classList.add("muzej-logo-hidden");
-      } else if (delta < -motionThreshold) {
-        document.body.classList.remove("muzej-logo-hidden");
-      }
-
-      previousY = currentY;
-      ticking = false;
-    }
-
-    function requestMuzejLogoVisibility() {
-      if (!ticking) {
-        window.requestAnimationFrame(updateMuzejLogoVisibility);
-        ticking = true;
-      }
-    }
-
-    window.addEventListener("scroll", requestMuzejLogoVisibility, { passive: true });
-    window.addEventListener("resize", requestMuzejLogoVisibility);
-
-    if (reducedMotion.addEventListener) {
-      reducedMotion.addEventListener("change", requestMuzejLogoVisibility);
-    } else if (reducedMotion.addListener) {
-      reducedMotion.addListener(requestMuzejLogoVisibility);
-    }
-
-    updateMuzejLogoVisibility();
-  })();
-</script>
 </body>
 </html>

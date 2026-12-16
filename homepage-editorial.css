@@ -252,7 +252,7 @@ main .focus .home-story-headline {
 
 /* Keep the Traditions heading centered while the arrows sit on its right. */
 .traditions .section-heading { position: relative; }
-:is(.traditions-controls, .catalogue-controls) {
+:is(.traditions-controls, .catalogue-controls, .spomenici-controls) {
   position: absolute;
   inset-inline-end: 0;
   top: 50%;
@@ -260,9 +260,9 @@ main .focus .home-story-headline {
   display: flex;
   gap: 4px;
 }
-:is(.traditions-controls, .catalogue-controls)[hidden],
-:is(#traditions-stories, #catalogue-stories) > [hidden] { display: none; }
-:is(.traditions-controls, .catalogue-controls) button {
+:is(.traditions-controls, .catalogue-controls, .spomenici-controls)[hidden],
+:is(#traditions-stories, #catalogue-stories, #spomenici-stories) > [hidden] { display: none; }
+:is(.traditions-controls, .catalogue-controls, .spomenici-controls) button {
   display: grid;
   place-items: center;
   width: 44px;
@@ -273,13 +273,13 @@ main .focus .home-story-headline {
   color: inherit;
   cursor: pointer;
 }
-:is(.traditions-controls, .catalogue-controls) button:hover { background: rgba(0, 0, 0, .045); }
-:is(.traditions-controls, .catalogue-controls) button:focus-visible { outline: 1px solid currentColor; outline-offset: -2px; }
+:is(.traditions-controls, .catalogue-controls, .spomenici-controls) button:hover { background: rgba(0, 0, 0, .045); }
+:is(.traditions-controls, .catalogue-controls, .spomenici-controls) button:focus-visible { outline: 1px solid currentColor; outline-offset: -2px; }
 /* Keep the whole pair visible in the story frame. */
 .traditions .chorapi-card-media img { object-fit: contain; object-position: center; }
 
-.catalogue-controls { position: static; transform: none; }
-.catalogue .section-heading { align-items: center; }
+:is(.catalogue-controls, .spomenici-controls) { position: static; transform: none; }
+:is(.catalogue, .spomeniks) .section-heading { align-items: center; }
 
 @media (max-width: 500px) {
   .traditions .section-heading:has(.traditions-controls:not([hidden])) {
@@ -287,7 +287,7 @@ main .focus .home-story-headline {
     align-items: center;
     gap: 12px;
   }
-  :is(.traditions-controls, .catalogue-controls) { position: static; transform: none; }
+  :is(.traditions-controls, .catalogue-controls, .spomenici-controls) { position: static; transform: none; }
 }
 
 .focus-header {
@@ -395,14 +395,10 @@ main .focus .home-story-headline {
 
 .spomenik-stories {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--gap);
   max-width: 1080px;
   margin-inline: auto;
-}
-
-@media (min-width: 701px) and (max-width: 1000px) {
-  .spomenik-stories { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 .spomenik-stories .story-media { aspect-ratio: 3 / 4; }

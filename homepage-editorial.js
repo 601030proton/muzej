@@ -164,6 +164,7 @@ function mountStoryCarousel(stories, controls, visibleCount) {
 
 mountStoryCarousel(document.querySelector('#traditions-stories'), document.querySelector('.traditions-controls'), 4);
 mountStoryCarousel(document.querySelector('#catalogue-stories'), document.querySelector('.catalogue-controls'), 3);
+mountStoryCarousel(document.querySelector('#spomenici-stories'), document.querySelector('.spomenici-controls'), 3);
 
 (() => {
   const carousel = document.getElementById('focus');
