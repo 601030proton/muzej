@@ -6,11 +6,11 @@
 <meta name="description" content="Dodole: Macedonia’s rain-making custom, its village processions, songs and shared hopes for the harvest.">
 <meta property="og:title" content="Dodole | Muzej">
 <meta property="og:description" content="A Macedonian rain-making custom of village processions, song, water and greenery.">
-<meta property="og:image" content="https://muzej.co/Assets/Dodole/rain2.png">
+<meta property="og:image" content="https://muzej.co/Assets/Dodole/dodole-rainmaking.webp">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Dodole | Muzej">
 <meta name="twitter:description" content="A Macedonian rain-making custom of village processions, song, water and greenery.">
-<meta name="twitter:image" content="https://muzej.co/Assets/Dodole/rain2.png">
+<meta name="twitter:image" content="https://muzej.co/Assets/Dodole/dodole-rainmaking.webp">
 <title>Dodole | Muzej</title>
 <link rel="canonical" href="https://muzej.co/dodole">
 <link rel="icon" type="image/png" href="./Assets/Muzej%20Logo/MuzejNewWord.png">
@@ -22,6 +22,7 @@
 <link rel="stylesheet" href="fonts.css?v=20261124-editorial">
 <link rel="stylesheet" href="more-from-muzej.css?v=20261124-editorial">
 <link rel="stylesheet" href="journal-layout.css">
+<link rel="stylesheet" href="bylines.css?v=20261107">
 <link rel="stylesheet" href="article-system.css?v=20261101-consistency-3">
 <link rel="stylesheet" href="article-intro.css?v=20261215-portrait">
 <link rel="stylesheet" href="muzej-header.css?v=20261127-scroll-masthead">
@@ -36,14 +37,32 @@
   a { color: inherit; text-underline-offset: .18em; }
   .journal-kicker { font: 400 11px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
   .dodole-page { font-family: var(--muzej-body-family); text-align: left; }
-  .dodole-body > .article-body-copy { grid-column: 2; }
-  @media (max-width: 760px) {
-    .dodole-body > .article-body-copy { grid-column: 1; }
+  .dodole-page .journal-hero > img {
+    width: min(100%, calc((100svh - 160px) * .75));
+    height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    object-position: 49% center;
   }
-  .dodole-recording { margin: 32px 0 48px; }
+  .dodole-recording {
+    margin: 0;
+    position: sticky;
+    top: 100px;
+    width: 100%;
+    min-width: 0;
+  }
   .dodole-recording iframe { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; }
   .dodole-recording figcaption { margin-top: 10px; }
-  .dodole-page .body-block > p.dodole-translation { margin-top: -.8em; font-style: italic; }
+  .dodole-page main .body-block > p:lang(mk) {
+    font-family: Georgia, serif !important;
+    margin-bottom: .3em;
+  }
+  @media (max-width: 760px) {
+    .dodole-page .journal-hero > img {
+      width: min(100%, calc(max(180px, 100svh - 255px) * .75));
+    }
+    .dodole-recording { position: static; }
+  }
 </style>
 </head>
 <body class="journal-layout dodole-page">
@@ -65,16 +84,22 @@
     <div class="journal-opening-copy muzej-intro-title">
       <p class="journal-kicker">Traditions</p>
       <h1 class="muzej-article-title">Dodole</h1>
+      <p class="journal-byline muzej-byline">Words <strong>Aleksandar Trajkovski</strong></p>
     </div>
     <div class="muzej-intro-media">
       <figure class="journal-hero muzej-intro-portrait">
-        <img src="./Assets/Dodole/rain-portrait.webp" alt="Black-and-white archival photograph of women and girls gathered around a Macedonian rain-making ritual" width="870" height="1160" fetchpriority="high" decoding="async">
+        <img src="./Assets/Dodole/dodole-rainmaking.webp" alt="A crowd surrounds a greenery-covered figure as a man raises a vessel of water." width="1278" height="816" fetchpriority="high" decoding="async">
       </figure>
       <p class="journal-deck muzej-intro-deck">A Macedonian rainmaking custom and the songs girls sang from door to door.</p>
     </div>
   </header>
   <article class="article-shell article-longform">
     <div class="content-row dodole-body">
+    <figure class="dodole-recording">
+  <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/uw6UeXdH7Lw?rel=0&amp;playsinline=1" title="Dodole — a Macedonian rain-making song" width="1280" height="720" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=uw6UeXdH7Lw">Watch on YouTube</a></figcaption>
+</figure>
+
       <div class="article-body-copy body-block">
 <p>At each house in a Dodole procession, a girl dressed in greenery and her companions sang for rain. The women who received them poured water over the girls while they sang. Ethnologist Mirjana Mirchevska records this form of the custom in Gorna Reka, in northwestern Macedonia. Accounts also use Dodole for the girl in greenery. At the doorway, the singers asked for rain as the people of the house acted it out.</p>
 <h2 class="chapter-heading">Water at the doorway</h2>
@@ -82,11 +107,7 @@
 <h2 class="chapter-heading">Listening to Dodole</h2>
 <p>In an archived 1990 recording from Istibanja, in eastern Macedonia, the pattern is clearest at the end of each couplet. One woman carries the tune over a sustained note held by two others, a technique known as drone singing. Then all three come together on the same pitch. The <a href="https://archives.crem-cnrs.fr/archives/items/CNRSMH_E_1996_013_001_003_015/" target="_blank" rel="noopener noreferrer">CNRS–Musée de l’Homme sound archive</a> associates the song with earlier processions of women and girls. The recording preserves a regional way of singing this kind of rain song, and Mirchevska’s fieldwork documents how the visits took place in Gorna Reka.</p>
 
-<p>In the version below, Dudule’s mother sits by the sea and prays. Her request starts with fine dew and moves from watered fields to a harvest, with the same plea for rain after each line. The upload’s date and performers are unverified. Its relationship to the documented Istibanja recording remains uncertain.</p>
-<figure class="dodole-recording">
-  <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/uw6UeXdH7Lw?rel=0&amp;playsinline=1" title="Dodole — a Macedonian rain-making song" width="1280" height="720" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
-  <figcaption><a href="https://www.youtube.com/watch?v=uw6UeXdH7Lw">Watch on YouTube</a></figcaption>
-</figure>
+<p>In the recording on this page, Dudule’s mother sits by the sea and prays. Her request starts with fine dew and moves from watered fields to a harvest, with the same plea for rain after each line. The upload’s date and performers are unverified. Its relationship to the documented Istibanja recording remains uncertain.</p>
 <h2 class="chapter-heading">Lyrics</h2>
         <p lang="mk">Дудулева мајка крај море седи<br>
         Вај, дудуле, дај Боже дожд</p><p class="dodole-translation" lang="en">Dudule’s mother sits by the sea.<br>O Dudule, God, grant us rain.</p>
@@ -106,7 +127,7 @@
 <p>Audio presented through <a href="https://www.youtube.com/watch?v=uw6UeXdH7Lw" target="_blank" rel="noopener noreferrer">Muzej’s YouTube channel</a>. A <a href="https://www.youtube.com/watch?v=ztA2vuByEiA" target="_blank" rel="noopener noreferrer">separate upload</a>, published September 10, 2021, attributes the recording to Bernard Lortat-Jacob and dates it to 1987. That description does not name the performers.</p>
 <p>The <a href="https://www.mnhn.fr/system/files/2023-07/siestes-sonores-paysages-musicaux-2023.pdf" target="_blank" rel="noopener noreferrer">Muséum national d’Histoire naturelle’s listening guide</a> instead credits an Istibanja Dodole recording to Bernard Lortat-Jacob and Jacques Bouët, 1990, issued on <em>Les voix du monde</em> (1996), disc III, track 15. The <a href="https://archives.crem-cnrs.fr/archives/items/CNRSMH_E_1996_013_001_003_015/" target="_blank" rel="noopener noreferrer">CNRS–Musée de l’Homme item record</a> dates its recording to 1990 and documents the vocal arrangement described above. Its relationship to the embedded upload has not been established. </p>
 <p>Ritual context: Mirjana Mirchevska, <a href="https://etno.pmf.ukim.mk/index.php/eaz/article/download/248/223/" target="_blank" rel="noopener noreferrer"><em>The Villages in the Ethnographic Region of Gorna Reka as Religious-Ritual Communities</em></a>.</p>
-<p>Hero photograph: Dodole ritual, identified by the YouTube uploader as Prilep, 1910s. Photographer and original collection unconfirmed. This photograph is separate from the audio presented here.</p>
+<p>Hero photograph supplied by Muzej. The photographer, date, and original collection are unconfirmed.</p>
 </details>
       </div>
     </div>
