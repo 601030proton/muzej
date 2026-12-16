@@ -51,7 +51,10 @@
     .listening-record { margin: 38px 0 0; padding-top: 22px; border-top: 1px solid #dedbd7; }
     .listening-record :is(h2,h3) { margin: 0 0 6px; font-size: clamp(21px, 2vw, 29px); line-height: 1.12; }
     .listening-record :is(h2,h3) span { font: 400 11px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif; white-space: nowrap; }
-    .listening-record p { margin: 0 0 .8em; font: inherit; }
+    .listening-record p {
+      margin: 0 0 .8em;
+      font: 400 var(--muzej-body-size)/var(--muzej-body-leading) var(--muzej-body-family);
+    }
     .record-title cite:lang(mk), .listening-record i:lang(mk) { font-family: Georgia, serif; }
     .listening-record .record-title { margin-bottom: .6em; }
     .bandcamp-player { display: block; width: 100%; height: 120px; border: 0; }
