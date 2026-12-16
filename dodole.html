@@ -24,9 +24,11 @@
 <link rel="stylesheet" href="journal-layout.css">
 <link rel="stylesheet" href="bylines.css?v=20261107">
 <link rel="stylesheet" href="article-system.css?v=20261101-consistency-3">
+<link rel="stylesheet" href="article-headlines.css">
 <link rel="stylesheet" href="article-intro.css?v=20261215-portrait">
 <link rel="stylesheet" href="muzej-header.css?v=20261127-scroll-masthead">
 <link rel="stylesheet" href="muzej-footer-logo.css?v=20261124-editorial">
+<link rel="stylesheet" href="photo-rails.css?v=20261129-rails">
 <link rel="stylesheet" href="editorial-sources.css?v=20261129-sources">
 <script defer src="muzej-header.js?v=20261127-scroll-masthead"></script>
 <script defer src="more-from-muzej.js?v=20261124-editorial"></script>
@@ -36,23 +38,25 @@
   body { --page-x: clamp(20px, 5.2vw, 72px); margin: 0; }
   a { color: inherit; text-underline-offset: .18em; }
   .journal-kicker { font: 400 11px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
-  .dodole-page { font-family: var(--muzej-body-family); text-align: left; }
+  .dodole-page .muzej-intro-deck { text-wrap: pretty; }
   .dodole-page .journal-hero > img {
     width: min(100%, calc((100svh - 160px) * .75));
     height: auto;
     aspect-ratio: 3 / 4;
     object-fit: cover;
-    object-position: 49% center;
   }
   .dodole-recording {
-    margin: 0;
-    position: sticky;
-    top: 100px;
-    width: 100%;
-    min-width: 0;
+    width: min(100%, 1080px);
+    margin: 0 auto clamp(64px, 8vw, 120px);
+    scroll-margin-top: 110px;
+  }
+  .dodole-recording h2 {
+    margin: 0 0 20px;
+    font: 400 clamp(26px, 3vw, 38px)/1.1 var(--muzej-body-family);
   }
   .dodole-recording iframe { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; }
-  .dodole-recording figcaption { margin-top: 10px; }
+  .dodole-recording figcaption { margin-top: 12px; }
+  .dodole-recording figcaption a { font-size: 14px; }
   .dodole-page main .body-block > p:lang(mk) {
     font-family: Georgia, serif !important;
     margin-bottom: .3em;
@@ -61,7 +65,6 @@
     .dodole-page .journal-hero > img {
       width: min(100%, calc(max(180px, 100svh - 255px) * .75));
     }
-    .dodole-recording { position: static; }
   }
 </style>
 </head>
@@ -95,10 +98,10 @@
   </header>
   <article class="article-shell article-longform">
     <div class="content-row dodole-body">
-    <figure class="dodole-recording">
-  <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/uw6UeXdH7Lw?rel=0&amp;playsinline=1" title="Dodole — a Macedonian rain-making song" width="1280" height="720" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
-  <figcaption><a href="https://www.youtube.com/watch?v=uw6UeXdH7Lw">Watch on YouTube</a></figcaption>
-</figure>
+      <figure class="article-body-media article-body-media--portrait">
+        <img src="./Assets/Dodole/rain2.png" alt="A group of women and girls gathered around a seated figure." width="912" height="1163" loading="lazy" decoding="async">
+        <figcaption>Dodole ritual, identified by the YouTube uploader as Prilep in the 1910s. Photographer and original collection unconfirmed.</figcaption>
+      </figure>
 
       <div class="article-body-copy body-block">
 <p>At each house in a Dodole procession, a girl dressed in greenery and her companions sang for rain. The women who received them poured water over the girls while they sang. Ethnologist Mirjana Mirchevska records this form of the custom in Gorna Reka, in northwestern Macedonia. Accounts also use Dodole for the girl in greenery. At the doorway, the singers asked for rain as the people of the house acted it out.</p>
@@ -107,7 +110,7 @@
 <h2 class="chapter-heading">Listening to Dodole</h2>
 <p>In an archived 1990 recording from Istibanja, in eastern Macedonia, the pattern is clearest at the end of each couplet. One woman carries the tune over a sustained note held by two others, a technique known as drone singing. Then all three come together on the same pitch. The <a href="https://archives.crem-cnrs.fr/archives/items/CNRSMH_E_1996_013_001_003_015/" target="_blank" rel="noopener noreferrer">CNRS–Musée de l’Homme sound archive</a> associates the song with earlier processions of women and girls. The recording preserves a regional way of singing this kind of rain song, and Mirchevska’s fieldwork documents how the visits took place in Gorna Reka.</p>
 
-<p>In the recording on this page, Dudule’s mother sits by the sea and prays. Her request starts with fine dew and moves from watered fields to a harvest, with the same plea for rain after each line. The upload’s date and performers are unverified. Its relationship to the documented Istibanja recording remains uncertain.</p>
+<p>In <a href="#dodole-recording">the recording below</a>, Dudule’s mother sits by the sea and prays. Her request starts with fine dew and moves from watered fields to a harvest, with the same plea for rain after each line. The upload’s date and performers are unverified. Its relationship to the documented Istibanja recording remains uncertain.</p>
 <h2 class="chapter-heading">Lyrics</h2>
         <p lang="mk">Дудулева мајка крај море седи<br>
         Вај, дудуле, дај Боже дожд</p><p class="dodole-translation" lang="en">Dudule’s mother sits by the sea.<br>O Dudule, God, grant us rain.</p>
@@ -131,6 +134,11 @@
 </details>
       </div>
     </div>
+    <figure class="dodole-recording" id="dodole-recording" aria-labelledby="dodole-recording-title">
+      <h2 id="dodole-recording-title">Listen to Dodole</h2>
+      <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/uw6UeXdH7Lw?rel=0&amp;playsinline=1" title="Dodole — a Macedonian rain-making song" width="1280" height="720" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=uw6UeXdH7Lw">Watch on YouTube</a></figcaption>
+    </figure>
   </article>
   <section class="more-from-muzej" data-more-from-muzej="traditions" aria-labelledby="more-from-muzej-title"></section>
 </main>
