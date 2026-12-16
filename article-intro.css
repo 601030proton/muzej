@@ -19,3 +19,16 @@ header.muzej-intro-opening .muzej-intro-deck{margin-top:28px}
 /* Reserve the opening screen for the headline and image before revealing the deck. */
 header.muzej-intro-opening>.muzej-intro-media>figure{min-height:calc(100svh - 80px)}
 @media(max-width:760px){header.muzej-intro-opening>.muzej-intro-media>figure{min-height:calc(100svh - 180px)}}
+
+/* Keep portrait photographs aligned across the traditions openings. */
+header.muzej-intro-opening .muzej-intro-portrait > img {
+  min-height: 0;
+  object-position: left top;
+}
+@media (max-width:760px) {
+  header.muzej-intro-opening .muzej-intro-portrait > img {
+    height: auto;
+    max-height: max(180px, calc(100svh - 255px));
+    object-position: center top;
+  }
+}
