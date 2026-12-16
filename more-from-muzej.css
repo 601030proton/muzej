@@ -158,15 +158,15 @@
 }
 
 /* Show the entire cassette GIF within the shared card frame. */
-.more-from-muzej .more-from-muzej-card-link[href$="radio-free-macedonia.html"] .more-from-muzej-card-image {
+.more-from-muzej .more-from-muzej-card-link:is([href$="/radio-free-macedonia"], [href$="radio-free-macedonia.html"]) .more-from-muzej-card-image {
   background: #fff;
 }
-.more-from-muzej .more-from-muzej-card-link[href$="radio-free-macedonia.html"] .more-from-muzej-card-image img {
+.more-from-muzej .more-from-muzej-card-link:is([href$="/radio-free-macedonia"], [href$="radio-free-macedonia.html"]) .more-from-muzej-card-image img {
   object-fit: contain;
   object-position: center;
   transform: none;
 }
 
 /* Radio Free: the white cassette plate must never inherit a page-specific frame. */
-.more-from-muzej .more-from-muzej-card-link[href$="radio-free-macedonia.html"] .more-from-muzej-card-image,
-.more-from-muzej .more-from-muzej-card-link[href$="radio-free-macedonia.html"] .more-from-muzej-card-image img{border:0!important;box-shadow:none!important;background:#fff!important}
+.more-from-muzej .more-from-muzej-card-link:is([href$="/radio-free-macedonia"], [href$="radio-free-macedonia.html"]) .more-from-muzej-card-image,
+.more-from-muzej .more-from-muzej-card-link:is([href$="/radio-free-macedonia"], [href$="radio-free-macedonia.html"]) .more-from-muzej-card-image img{border:0!important;box-shadow:none!important;background:#fff!important}
